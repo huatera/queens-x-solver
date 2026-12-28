@@ -6,7 +6,9 @@
 
 ## 先查战绩
 
-**直接打开 [二代困难模式实机战绩页](docs/queens-x.html)**。在 GitHub 文件页点右上角的 **Download raw file**，保存后双击 HTML 即可离线查询，无需安装游戏或 Node.js。输入 `Ex2-6`、关名或装备名，可查看每次尝试的结果和换入的装备。选择「有重试」可查看六个重试过的关卡。
+**[下载二代困难模式实机战绩页](https://github.com/huatera/queens-x-solver/releases/download/v0.2.0/queens-x.html)**，双击保存的 HTML 即可离线查询，无需安装游戏或 Node.js。已下载源码的读者也可以直接打开 [docs/queens-x.html](docs/queens-x.html)。
+
+输入 `Ex2-6`、关名或装备名，可查看每次尝试的结果和换入的装备。选择「有重试」可查看六个重试过的关卡。
 
 命令行查询使用 Node.js 22 或更高版本，无需安装 npm 依赖。以下命令都在仓库根目录运行。查表和复算历史统计不需要游戏。
 
