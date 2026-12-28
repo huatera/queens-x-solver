@@ -74,6 +74,7 @@ function verifyLiveSummary() {
 }
 
 if (require.main === module) {
+  require('./report')();
   verifyLiveSummary();
   const rows = readPairs();
   const d = summarize(rows);

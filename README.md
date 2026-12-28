@@ -6,7 +6,9 @@
 
 ## 先查战绩
 
-以下命令都在仓库根目录运行。使用 Node.js 22 或更高版本，无需安装 npm 依赖。查表和复算历史统计不需要游戏。
+**直接打开 [二代困难模式实机战绩页](docs/queens-x.html)**。在 GitHub 文件页点右上角的 **Download raw file**，保存后双击 HTML 即可离线查询，无需安装游戏或 Node.js。输入 `Ex2-6`、关名或装备名，可查看每次尝试的结果和换入的装备。选择「有重试」可查看六个重试过的关卡。
+
+命令行查询使用 Node.js 22 或更高版本，无需安装 npm 依赖。以下命令都在仓库根目录运行。查表和复算历史统计不需要游戏。
 
 ```powershell
 node queens-x/visible.js --list
@@ -16,6 +18,8 @@ node results/verify.js
 ```
 
 第一条列出每关获胜时的装备。`stage.js` 按编号或中文名查看困难模式历史实机记录，包括每次尝试的装备、胜负、耗时和求解器资源占用。最后一条复算实机统计与 Ex2-6 离线配对结果。
+
+维护战绩页时，运行 `node results/report.js` 从已发布的 JSON 更新 HTML 内的逐局记录，再用 `node results/verify.js` 核对两处数据是否一致。
 
 ## 先看一局
 
