@@ -2,16 +2,22 @@
 
 《女王游戏 X》V1.20 的非官方求解器。输入游戏里看到的关卡名，就能查困难配装、离线跑一局，或比较同一副开局下两套策略的表现。默认命令只用玩家可见的信息做决定，每走一步都重新看牌。
 
-[73 关配装表](docs/HARD.md) · [胜率与逐局数据](docs/RESULTS.md) · [实机与开发指南](docs/USAGE.md) · [MIT](LICENSE)
+[73 关配装表](docs/HARD.md) · [胜率与逐局数据](docs/RESULTS.md) · [实机与开发指南](docs/USAGE.md) · [一代 Queens Casino](https://github.com/huatera/queens-casino-solver) · [MIT](LICENSE)
 
-## 先看一局
+## 先查战绩
 
 以下命令都在仓库根目录运行。使用 Node.js 22 或更高版本，无需安装 npm 依赖。查表和复算历史统计不需要游戏。
 
 ```powershell
 node queens-x/visible.js --list
+node results/stage.js Ex2-6
+node results/stage.js 波卡托罗模式
 node results/verify.js
 ```
+
+第一条列出每关获胜时的装备。`stage.js` 按编号或中文名查看困难模式历史实机记录，包括每次尝试的装备、胜负、耗时和求解器资源占用。最后一条复算实机统计与 Ex2-6 离线配对结果。
+
+## 先看一局
 
 运行求解器需要自己的 Windows 版 Queens X V1.20。把示例路径换成安装目录里 `resources/app.asar` 的绝对路径。
 

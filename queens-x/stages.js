@@ -11,7 +11,7 @@ function label({ stage, name }) {
 
 function findStage(input) {
   const key = input.trim().toLowerCase();
-  const match = stages.find(s => s.stage.toLowerCase() === key || s.name === key || String(s.chapter) === key);
+  const match = stages.find(s => s.stage.toLowerCase() === key || s.name.toLowerCase() === key || String(s.chapter) === key);
   if (!match) throw Error(`未找到关卡 ${input}，运行 node queens-x/visible.js --list 查看全部关卡。`);
   return match;
 }
