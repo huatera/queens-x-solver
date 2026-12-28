@@ -1,0 +1,25 @@
+# Installed game files and runtime output are local only.
+**/upstream/
+**/upstream-manifest.json
+**/data/
+**/logs/
+**/saves/
+*.asar
+*.samples
+*.jsonl
+*.log
+*.png
+*.exe
+*.dll
+*.zip
+*.local.*
+.env*
+node_modules/
+bin/
+obj/
+publish/
+.vs/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db

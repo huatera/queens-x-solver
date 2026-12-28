@@ -1,0 +1,69 @@
+{
+  "stage": "Ex2-6",
+  "maxActions": 400,
+  "maxExpanded": 120000,
+  "baseline": [
+    "透视眼镜·命",
+    "繁茂",
+    "压平",
+    "小型魔法"
+  ],
+  "candidate": [
+    "透视眼镜·命",
+    "烈焰",
+    "压平",
+    "小型魔法"
+  ],
+  "csvSHA256": "a46d8508107c3b6e3af6b5ab30cf9c186ff33500e077d94d34afef4e41530f76",
+  "sources": {
+    "engine": "8f2925ca09ca47a8fdd404bb2d0fb7c825a8a35acda1db5a1abb93252c461b21",
+    "adapter": "10ec8d39af6fc3e0abd873db296bc423f13e435d0134e022ac662edacc0b90ca",
+    "bench-public-fe151-loadout": "5c9c65cf11dd381d09ad100380bb2d74fa81187d1ad4f78668ffb9200c88db39",
+    "check": "893d43932ffde3bb471892f0fe4a0710cf611bdd39880b06f5c036d6e7f97641",
+    "magic-planner": "ee2e81c5e2acdefbcba6f7eab78cf3e0b778b5dcab0c57ece63e99c35caf4462",
+    "magic-routes": "1595735d72b1ee75c1a77e9271519444cab4ac1129f7e799b418f9c4d8c2304d",
+    "magic-rescue": "b9e9e588f652ee7b874b1fc91ba3323b72db70a85b98ee8b81275349edaa5467",
+    "visiblePolicy": "9fa7cc8eb006939e366ba81292bad0defd1620678a93c55287af45b4b85c3634",
+    "magicPlanner": "ee2e81c5e2acdefbcba6f7eab78cf3e0b778b5dcab0c57ece63e99c35caf4462",
+    "magicRoutes": "1595735d72b1ee75c1a77e9271519444cab4ac1129f7e799b418f9c4d8c2304d",
+    "compare": "1c7a84309f7e8838cc5ded9c3d0f9745086b01aade61a4d1fb0c407033c8122b"
+  },
+  "batches": [
+    {
+      "first": 22970,
+      "count": 512,
+      "runner": "cc9f94898e56b40bb5e53325faa783005b3010044911d636e1334fd424715adb",
+      "originalSHA256": "ce240fd23bf27fd34a74ccc995c520c15c0bd97f00fbbc0371fdf9d778f59838"
+    },
+    {
+      "first": 23482,
+      "count": 512,
+      "runner": "cc9f94898e56b40bb5e53325faa783005b3010044911d636e1334fd424715adb",
+      "originalSHA256": "33ccf3a34ad8f33feddffff90b30663c522ca27d9a0768da7cb8201ac6f70fde"
+    },
+    {
+      "first": 23994,
+      "count": 512,
+      "runner": "cc9f94898e56b40bb5e53325faa783005b3010044911d636e1334fd424715adb",
+      "originalSHA256": "b6e26e1ede3a37736706b9e183ee35dc530dd7dfa4f92c3a53e5e2837e6bfb02"
+    },
+    {
+      "first": 26042,
+      "count": 512,
+      "runner": "3bc3eefc33dd4c1214eb9ced65361982ab82c243a6a9ae0b0f135cfb64f99b27",
+      "originalSHA256": "4b3f5d1a7b8c84b13c6be1c6aae9b652ab57167c21d4a2a99f0a3cf1688e1b2c"
+    },
+    {
+      "first": 26554,
+      "count": 512,
+      "runner": "3bc3eefc33dd4c1214eb9ced65361982ab82c243a6a9ae0b0f135cfb64f99b27",
+      "originalSHA256": "6cc012df7e4bd3c00afea1470bff6b3dadbea377055819e7ea1e62d30b825770"
+    },
+    {
+      "first": 27066,
+      "count": 512,
+      "runner": "2b90acd5a0416128366ee0a22c12103e8e907a22d8e887c1103d134634f2e5d2",
+      "originalSHA256": "559496c11bed5e63ac957493ce160fa6878b784a79c1d17d5982ba9ca544663f"
+    }
+  ]
+}

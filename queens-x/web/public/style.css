@@ -1,0 +1,108 @@
+/* A card-table look, because this is a poker-solitaire game's helper, not a dashboard. */
+:root {
+  --felt: #0f2d24;
+  --felt-2: #143a2e;
+  --ink: #eaf3ee;
+  --muted: #9db4a9;
+  --gold: #d9b25f;
+  --win: #59c48a;
+  --lose: #e0715f;
+  --line: rgba(233, 243, 238, .14);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.6 -apple-system, "Segoe UI", "Noto Sans SC", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(120% 90% at 50% 0%, var(--felt-2), var(--felt) 60%, #081a14 100%);
+  min-height: 100vh;
+}
+
+header { padding: 28px 24px 8px; max-width: 900px; margin: 0 auto; }
+header h1 { margin: 0; font-size: 24px; letter-spacing: .04em; }
+header .sub { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+
+main { max-width: 900px; margin: 0 auto; padding: 12px 24px 40px; display: grid; gap: 16px; }
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .035);
+  padding: 16px 18px;
+}
+
+.panel h2 { margin: 0 0 12px; font-size: 15px; color: var(--gold); letter-spacing: .08em; }
+
+label { color: var(--muted); font-size: 13px; }
+select, input, button {
+  font: inherit;
+  color: var(--ink);
+  background: #10291f;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+select, input[type=number] { min-width: 90px; }
+button {
+  cursor: pointer;
+  border-color: rgba(217, 178, 95, .5);
+  color: var(--gold);
+  font-weight: 600;
+}
+button:hover:not(:disabled) { background: #16352a; }
+button:disabled { opacity: .5; cursor: wait; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.controls label { display: grid; gap: 4px; }
+
+/* Custom four-slot picker: dashed to read as "optional extra", not as another control row. */
+.custom {
+  margin-top: 12px; padding: 12px 14px; border: 1px dashed var(--line);
+  border-radius: 10px; background: rgba(0, 0, 0, .18);
+}
+.custom-head { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+.custom-head b { color: var(--gold); }
+.slots { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.slots select { width: 100%; }
+#customPreview { margin-top: 8px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+.objectives { margin-top: 12px; display: grid; gap: 6px; }
+.objective {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px;
+  padding: 8px 10px; border-radius: 8px; background: rgba(0, 0, 0, .22);
+  font-size: 13px;
+}
+.objective .type { color: var(--muted); font-size: 12px; }
+.objective .target { color: var(--gold); font-variant-numeric: tabular-nums; }
+
+.advice { display: grid; gap: 10px; }
+.recommended {
+  border: 1px solid rgba(217, 178, 95, .45);
+  background: rgba(217, 178, 95, .08);
+  border-radius: 10px; padding: 12px 14px;
+}
+.recommended .title { font-weight: 700; color: var(--gold); }
+.chain-item { display: grid; gap: 2px; padding: 8px 12px; border-left: 2px solid var(--line); }
+.chain-item .ids { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+.fallback-label { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.warn { color: var(--lose); font-size: 13px; }
+
+/* Real-time chapters (Field effect 51, Flare): a warning that changes how to read a verdict,
+   so it gets its own colour rather than the generic red one. */
+.realtime {
+  color: var(--gold); font-size: 13px; border-left: 2px solid var(--gold);
+  padding: 6px 10px; background: rgba(217, 178, 95, .08); border-radius: 6px;
+}
+
+.status { margin-top: 12px; color: var(--muted); font-size: 13px; min-height: 20px; }
+.result { margin-top: 8px; display: grid; gap: 6px; }
+.verdict { font-size: 22px; font-weight: 700; letter-spacing: .06em; }
+.verdict.win { color: var(--win); }
+.verdict.lose { color: var(--lose); }
+.verdict.timeout { color: var(--gold); }
+.metrics { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.note { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
+
+footer { max-width: 900px; margin: 0 auto; padding: 0 24px 32px; color: var(--muted); font-size: 12px; }

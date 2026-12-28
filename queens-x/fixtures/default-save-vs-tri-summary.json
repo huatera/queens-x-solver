@@ -1,0 +1,23 @@
+{
+  "method": "cap-only deterministic; budget=ms=1e9; maxExpanded=4000; baseCap=400; seeds=1..6",
+  "chapters": 56,
+  "totals": {
+    "pairs": 336,
+    "saveWins": 336,
+    "triWins": 331,
+    "w2l": [
+      "5506#1",
+      "5506#2",
+      "5506#3",
+      "5506#5",
+      "5506#6"
+    ],
+    "l2w": [],
+    "triFaster": 210,
+    "saveFaster": 41,
+    "turnTies": 85,
+    "triMoreLife": 71,
+    "saveMoreLife": 240,
+    "lifeTies": 25
+  }
+}

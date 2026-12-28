@@ -1,0 +1,516 @@
+{
+  "realChapterCount": 73,
+  "rows": [
+    {
+      "id": 1101,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1102,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1103,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1104,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1105,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1106,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1201,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1202,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1203,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1204,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1205,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1206,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1301,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1302,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1303,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1304,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1305,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1306,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1401,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1402,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1403,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1404,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1405,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1406,
+      "recommended": {
+        "alias": "draw"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 1501,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1502,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1503,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1504,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1505,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1506,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 1601,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1602,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1603,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1604,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1605,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 1606,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 3101,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 3102,
+      "recommended": {
+        "alias": "draw2"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 3103,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 3104,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 3105,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 3106,
+      "recommended": {
+        "alias": "stealDraw"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 3201,
+      "recommended": {
+        "alias": "stealA"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 5101,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5102,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 5103,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5104,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5105,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5106,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 5201,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5202,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5203,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5204,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5205,
+      "recommended": {
+        "alias": "tri"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 5206,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "required-alternative"
+    },
+    {
+      "id": 5301,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5302,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5303,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5304,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5305,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5306,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5401,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5402,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5403,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5404,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5405,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5406,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5501,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5502,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5503,
+      "recommended": {
+        "alias": "magic"
+      },
+      "recommendationKind": "faster-alternative"
+    },
+    {
+      "id": 5504,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5505,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    },
+    {
+      "id": 5506,
+      "recommended": {
+        "alias": "save"
+      },
+      "recommendationKind": "measured-default"
+    }
+  ]
+}

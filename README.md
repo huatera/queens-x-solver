@@ -1,0 +1,56 @@
+# Queens X Solver
+
+《女王游戏 X》V1.20 的非官方求解器。输入游戏里看到的关卡名，就能查困难配装、离线跑一局，或比较同一副开局下两套策略的表现。默认命令只用玩家可见的信息做决定，每走一步都重新看牌。
+
+[73 关配装表](docs/HARD.md) · [胜率与逐局数据](docs/RESULTS.md) · [实机与开发指南](docs/USAGE.md) · [MIT](LICENSE)
+
+## 先看一局
+
+以下命令都在仓库根目录运行。使用 Node.js 22 或更高版本，无需安装 npm 依赖。查表和复算历史统计不需要游戏。
+
+```powershell
+node queens-x/visible.js --list
+node results/verify.js
+```
+
+运行求解器需要自己的 Windows 版 Queens X V1.20。把示例路径换成安装目录里 `resources/app.asar` 的绝对路径。
+
+```powershell
+$env:QUEENS_X_ASAR = 'D:\Games\Queens X\resources\app.asar'
+npm --prefix queens-x run extract
+node queens-x/visible.js 4-1 --seed 1
+```
+
+首次准备只读安装包，并把匹配版本的规则脚本保存在本机。以后离线运行可直接从第三行开始。命令默认使用 [困难实机胜局的装备](docs/HARD.md)，不会启动游戏或购买物品。
+
+例如 4-1「请遵守规则哦☆」会用 **透视眼镜·命、抽牌II、种子、方块**。本版在种子 1 上第 8 回合获胜，剩余 5 生命，共走 45 步，扩展 371 次。换关或换装时直接用界面名称。
+
+```powershell
+node queens-x/visible.js 5-3 --seed 1
+node queens-x/visible.js Ex2-6 --seed 22970 --gear '透视眼镜·命,繁茂,压平,小型魔法'
+```
+
+## 测到了什么
+
+| 测试 | 实际结果 | 怎样解读 |
+|---|---|---|
+| 困难模式实机 | 73 关共 80 局，67 关首局通过，合计重试 7 次 | 历史测试中途换过装备和策略，16 个固定教程另计 |
+| Ex2-6 离线配对 | 繁茂 2,009/3,072 胜，烈焰加动态升级 2,332/3,072 胜 | 胜率 65.40% → 75.91%，仅限这个关卡和这批种子 |
+
+烈焰方案多赢了 323 局，但也丢了 443 局基线胜局，仍留在实验目录。下方命令只跑三对。第一对能看到回退，第三对能看到转胜。
+
+```powershell
+npm --prefix queens-x run pairs -- 22970 3
+```
+
+## 选择入口
+
+| 用途 | 入口 | 决策可用的信息 |
+|---|---|---|
+| 按游戏关名试打困难关 | [visible.js](queens-x/visible.js) | 当前手牌、桌面、界面提示和当前奖励菜单 |
+| 对比繁茂与烈焰 | [Ex2-6 配对实验](queens-x/experiments/visible-coverage/ex2-6.js) | 同样的可见信息，另加当局已经执行的动作 |
+| 在自己的游戏里试打 | [实机步骤](docs/USAGE.md#实机试打) | `--live` 使用可见信息，操作会产生游戏结算记录 |
+| 浏览装备、跑离线搜索 | `npm --prefix queens-x run web` | 网页和 `cli.js` 搜索可使用完整模拟牌序 |
+| 比较 Node 和 .NET 下的搜索 | [.NET 8 宿主](queens-x-dotnet/README.md) | 固定版本的 JavaScript 搜索，由 ClearScript V8 执行 |
+
+仓库采用 [MIT 许可证](LICENSE)。许可范围涵盖本仓库的求解器和文档。游戏程序、原版规则脚本、素材与玩家存档均需自行提供或在本地生成，未随仓库发布。
