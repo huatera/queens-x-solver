@@ -8,7 +8,8 @@ const { spawnSync } = require('node:child_process');
 function main() {
   const { values, positionals } = parseArgs({ allowPositionals: true, options: {
     list: { type: 'boolean' }, live: { type: 'boolean' }, retry: { type: 'boolean' },
-    seed: { type: 'string' }, gear: { type: 'string' }, series: { type: 'string' }
+    seed: { type: 'string' }, gear: { type: 'string' }, series: { type: 'string' },
+    'synchro-memo': { type: 'boolean' }
   }});
   if (values.list) {
     for (const stage of stages) console.log(`${label(stage)}  ${stage.equipment.join('、')}`);
@@ -23,6 +24,7 @@ function main() {
   }
   console.log(label(stage), equipment.join('、'));
   if (values.live) {
+    if (values['synchro-memo']) throw Error('--synchro-memo 是 Ex4 离线实验选项。');
     if (values.seed !== undefined) throw Error('实机发牌无法指定种子。');
     const series = values.series ?? 'default';
     if (!/^[a-zA-Z0-9_-]+$/.test(series)) throw Error('批次名仅支持英文字母、数字、下划线和短横线。');
@@ -47,7 +49,9 @@ function main() {
     return item.id;
   });
   const {test} = require('./experiments/visible-coverage/check');
-  const {result, turn, life, steps, expanded, ms, cpuMs} = test(adapter,stage.chapter,false,skills,undefined,120000);
+  const policy = values['synchro-memo'] ? require('./experiments/visible-coverage/synchro-memo') :
+    stage.chapter === 5406 ? require('./experiments/visible-coverage/aurora-candidate') : undefined;
+  const {result, turn, life, steps, expanded, ms, cpuMs} = test(adapter,stage.chapter,false,skills,policy,120000);
   console.log(JSON.stringify({seed, result, turn, life, steps, expanded, ms, cpuMs}));
 }
 
