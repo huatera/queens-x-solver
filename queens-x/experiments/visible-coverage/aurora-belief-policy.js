@@ -1,27 +1,23 @@
 'use strict';
 
 const { PublicDeckBelief } = require('./aurora-deck-belief');
-const { makePolicy } = require('./aurora-survival');
+const published = require('./aurora-candidate');
 
 function makeBeliefPolicy({
   reserve = 12,
   minimumProbabilityGain = 0,
-  ...policyOptions
+  tieBreakExpectedLength = false,
+  preserveImmediateDraw = false,
+  requireExtraDrawOnTie = false,
+  bankDeadEnd = false,
+  bankOnlyAfterOverride = false,
+  chargeAllEvaluations = false,
+  groupEquivalentDraws = false,
+  fallback = published
 } = {}) {
-  const fallback = makePolicy({
-    reserve,
-    guardPlays: true,
-    objectiveGuard: true,
-    guardAfterCombo: 2,
-    guardThroughTurn: 2,
-    objectiveGuardStartTurn: 3,
-    rescueNoDrawStart: true,
-    rescueSameSuitStart: true,
-    rescueNoDrawMinCard: 7,
-    ...policyOptions
-  });
   const deckBelief = new PublicDeckBelief();
   let previousAction = null;
+  let overriddenTurn = null;
 
   return {
     hints: fallback.hints,
@@ -30,6 +26,7 @@ function makeBeliefPolicy({
       const original = fallback.recommend(view, guide);
       const { action } = original;
       const { chapterId, turn, phase, hand, board, player, enemy } = view;
+      if (turn === 1 && view.totalCardCount === 0) overriddenTurn = null;
 
       if (!deck.valid || chapterId !== 5406 || phase !== 'player_select' ||
           turn > 2 || action.kind !== 'play' || enemy.handCount !== 0 ||
@@ -41,10 +38,27 @@ function makeBeliefPolicy({
         return original;
       }
 
+      if (bankDeadEnd && (!bankOnlyAfterOverride || overriddenTurn === turn) &&
+          canBankDeadEnd(view, guide, action.handIndex)) {
+        previousAction = { kind: 'endTurn' };
+        return { action: previousAction, expanded: original.expanded };
+      }
+
       const needed = Math.max(0, Math.ceil((
         enemy.currentAtk - player.life + 1 + (turn === 1 ? reserve : 0)
       ) / enemy.reduceAtkPerCombo));
       if (!needed) {
+        previousAction = action;
+        return original;
+      }
+
+      const originalDraws = guide.moves[action.handIndex].draw;
+      const alternatives = hand.map((_, index) => index).filter(index => {
+        const move = guide.moves[index];
+        return index !== action.handIndex && move.legal && move.draw <= 1 &&
+          (!preserveImmediateDraw || move.draw >= originalDraws);
+      });
+      if (groupEquivalentDraws && alternatives.length === 0) {
         previousAction = action;
         return original;
       }
@@ -57,6 +71,7 @@ function makeBeliefPolicy({
         return 1 + route.longest(-1, route.plain, route.squares);
       };
 
+      let drawGroups;
       function chanceFor(handIndex) {
         const draws = guide.moves[handIndex].draw;
         if (draws === 0) {
@@ -68,8 +83,8 @@ function makeBeliefPolicy({
         let total = 0;
         let successes = 0;
         let routeLengthSum = 0;
-        for (const [key, count] of deck.nextCards) {
-          const drawnCard = { n: Number(key[0]), suit: key[1], option: null };
+        drawGroups ??= groupDraws(hand, deck.nextCards, groupEquivalentDraws);
+        for (const { card: drawnCard, count } of drawGroups) {
           const length = routeAfterPlay(handIndex, drawnCard);
           total += count;
           routeLengthSum += length * count;
@@ -81,27 +96,70 @@ function makeBeliefPolicy({
       const originalChance = chanceFor(action.handIndex);
       if (!originalChance || originalChance.successes === originalChance.total) {
         previousAction = action;
-        return original;
+        return chargeAllEvaluations ? { action, expanded } : original;
       }
 
       let best = { handIndex: action.handIndex, ...originalChance };
-      for (let handIndex = 0; handIndex < guide.moves.length; handIndex++) {
-        if (!guide.moves[handIndex].legal || handIndex === action.handIndex) continue;
+      for (const handIndex of alternatives) {
         const chance = chanceFor(handIndex);
-        if (!chance || chance.successes * best.total <= best.successes * chance.total) continue;
+        if (!chance) continue;
+        const tiesOriginal = chance.successes * originalChance.total ===
+          originalChance.successes * chance.total;
+        if (requireExtraDrawOnTie && tiesOriginal && guide.moves[handIndex].draw <= originalDraws) continue;
+        const probabilityDifference = chance.successes * best.total - best.successes * chance.total;
+        if (probabilityDifference < 0) continue;
+        if (probabilityDifference === 0 &&
+            (!tieBreakExpectedLength || chance.expectedLength <= best.expectedLength)) continue;
         best = { handIndex, ...chance };
       }
 
       const originalProbability = originalChance.successes / originalChance.total;
       const bestProbability = best.successes / best.total;
-      const improved = best.handIndex === action.handIndex ||
-        bestProbability - originalProbability < minimumProbabilityGain
-        ? original
-        : { action: { kind: 'play', handIndex: best.handIndex }, expanded };
-      previousAction = improved.action;
-      return improved;
+      const switchAction = best.handIndex !== action.handIndex &&
+        bestProbability - originalProbability >= minimumProbabilityGain;
+      if (switchAction) overriddenTurn = turn;
+      previousAction = switchAction ? { kind: 'play', handIndex: best.handIndex } : action;
+      return switchAction || chargeAllEvaluations ? { action: previousAction, expanded } : original;
     }
   };
+}
+
+const canPlay = (left, right) => !left || left.option === 'square' ||
+  right.option === 'square' || left.suit === right.suit || Math.abs(left.n - right.n) <= 1;
+
+function groupDraws(hand, nextCards, enabled) {
+  const groups = new Map();
+  for (const [key, count] of nextCards) {
+    const card = { n: Number(key[0]), suit: key[1], option: null };
+    let signature = key;
+    if (enabled) {
+      // The hypothetical card only changes the edges to cards already in
+      // hand. Include the chosen card, since it becomes the starting tail.
+      signature = hand.reduce((mask, other, index) =>
+        canPlay(card, other) ? mask | (1 << index) : mask, 0);
+    }
+    const group = groups.get(signature);
+    if (group) group.count += count;
+    else groups.set(signature, { card, count });
+  }
+  return [...groups.values()];
+}
+
+function canBankDeadEnd(view, guide, handIndex) {
+  const { board, enemy, hand, player } = view;
+  const move = guide.moves[handIndex];
+  if (enemy.currentAtk !== 0 || board.length < 17 || move.draw || move.progress ||
+      guide.skills.length || guide.moves.some((other, index) => index !== handIndex && other.legal) ||
+      hand.some((card, index) => card.option || card.buffs?.length ||
+        index !== handIndex && canPlay(hand[handIndex], card))) return false;
+  // This experiment uses the standard Aurora equipment. Stop only when
+  // the last playable card cannot add progress or make a skill affordable.
+  const income = 1 + (player.buffs.find(buff => buff.id === 205)?.value ?? 0);
+  if ([1, 5, 15, 30].some(cost => player.mp < cost && player.mp + income >= cost)) return false;
+  const ordinaryCards = hand.filter(card => !card.option).length;
+  const bankNow = Math.min(player.maxMp, player.mp + 5 * ordinaryCards);
+  const bankAfterPlay = Math.min(player.maxMp, player.mp + income + 5 * (ordinaryCards - 1));
+  return bankNow > bankAfterPlay;
 }
 
 function makeRoutes(hand, tail, visit) {
@@ -110,9 +168,6 @@ function makeRoutes(hand, tail, visit) {
     .reduce((left, right) => left | right, 0);
   const squares = hand.length - hand.filter(card => !card.option).length;
   const cache = new Map();
-  const canPlay = (left, right) => !left || left.option === 'square' ||
-    right.option === 'square' || left.suit === right.suit ||
-    Math.abs(left.n - right.n) <= 1;
 
   function longest(top, mask, wild) {
     const key = `${top}/${mask}/${wild}`;

@@ -21,11 +21,9 @@ node results/verify.js
 
 第一条列出每关获胜时的装备。`stage.js` 按编号或中文名查看困难模式历史实机记录，包括每次尝试的装备、胜负、耗时和求解器资源占用。最后一条复算实机统计与 Ex2-6 离线配对结果。
 
-困难 Ex4-6「北极光」的离线默认策略已加入可见断链救援规则。216 局配对测试中候选赢 200 局，缓存基线赢 190 局，没有基线胜局回退。样本仅覆盖这一关。完整规则和逐局记录见[北极光实验报告](docs/SYNCHRO-MEMO.md#北极光可见断链救援)与[配对数据](results/aurora-visible-guard-pairs.json)。传入 `--synchro-memo` 可运行缓存基线。
+困难 Ex4-6「北极光」的早期可见断链策略在 216 局配对测试中赢 200 局，缓存基线赢 190 局。当前默认策略在后续 667 局中赢 645 局，对照已发布候选的 637 局。实验与逐局记录见[北极光报告](docs/SYNCHRO-MEMO.md)和[当前策略配对数据](results/aurora-resource-guard-pairs.json)。传入 `--synchro-memo` 可运行缓存搜索策略。
 
-后续 320 局交叉种子复测中，候选赢 304 局，基线赢 300 局，含 3 次基线胜局回退。新的一批 64 个种子上候选 64/64 胜，基线 63/64 胜。详见[后续复测记录](docs/SYNCHRO-MEMO.md#后续种子与装备复测)和[逐局数据](results/aurora-cross-seed-followup.json)。
-
-按公开牌型估算抽牌概率的实验，在 280 局中比已发布候选多赢 1 局，但新种子集胜局数持平，且增加扩展和 CPU 用时，因此仍留在实验目录。[报告与逐局数据](docs/SYNCHRO-MEMO.md#按公开牌型估算抽牌概率)。
+后续 320 局交叉种子复测中，候选赢 305 局，基线赢 300 局，含 2 次基线胜局回退。新的一批 64 个种子上候选 64/64 胜，基线 63/64 胜。详见[后续复测记录](docs/SYNCHRO-MEMO.md#后续种子与装备复测)和[逐局数据](results/aurora-cross-seed-followup.json)。
 
 维护战绩页时，运行 `node results/report.js` 从已发布的 JSON 更新 HTML 内的逐局记录，再用 `node results/verify.js` 核对两处数据是否一致。
 

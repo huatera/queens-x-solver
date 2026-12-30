@@ -50,7 +50,7 @@ function main() {
   });
   const {test} = require('./experiments/visible-coverage/check');
   const policy = values['synchro-memo'] ? require('./experiments/visible-coverage/synchro-memo') :
-    stage.chapter === 5406 ? require('./experiments/visible-coverage/aurora-candidate') : undefined;
+    stage.chapter === 5406 ? require('./experiments/visible-coverage/aurora-resource-candidate') : undefined;
   const {result, turn, life, steps, expanded, ms, cpuMs} = test(adapter,stage.chapter,false,skills,policy,120000);
   console.log(JSON.stringify({seed, result, turn, life, steps, expanded, ms, cpuMs}));
 }

@@ -51,7 +51,7 @@ node queens-x/visible.js Ex4-6 --seed 800061 --synchro-memo
 
 ## 后续种子与装备复测
 
-又用 800001、810001、840001、850001、860001 起始的五批种子复测了已发布候选。共 320 局中，缓存基线 300 胜，候选 304 胜，7 局由败转胜，3 局由胜转败。810、840、850 号段参与过后续排查和筛查。860001–860064 是候选冻结后新跑的一批，基线 63/64 胜，候选 64/64 胜，没有回退。逐局记录见[后续种子复测数据](../results/aurora-cross-seed-followup.json)。
+又用 800001、810001、840001、850001、860001 起始的五批种子复测了已发布候选。共 320 局中，缓存基线 300 胜，候选 305 胜，7 局由败转胜，2 局由胜转败。后续重跑发现种子 850010 原复测记录与当前策略不符，逐局数据已按同源代码复核结果更正。810、840、850 号段参与过后续排查和筛查。860001–860064 是候选冻结后新跑的一批，基线 63/64 胜，候选 64/64 胜，没有回退。逐局记录见[后续种子复测数据](../results/aurora-cross-seed-followup.json)。
 
 Node CPU 累计值为缓存基线 61.614 秒、候选 60.423 秒。候选展开次数更多，为 3,821,983 次，对照 3,608,656 次。耗时受运行负载影响，这批结果不足以证明 CPU 有稳定下降。没有采集内存。
 
@@ -78,6 +78,29 @@ Ex4-6 初始牌库固定为 1–8、五种花色各一张。离线实验只从�
 node queens-x/experiments/visible-coverage/bench-aurora-survival.js belief-screen > aurora-belief-screen.jsonl
 node queens-x/experiments/visible-coverage/bench-aurora-survival.js belief-heldout > aurora-belief-heldout.jsonl
 node queens-x/test-aurora-deck-belief.js
+```
+
+## 保住抽牌与回合末魔力
+
+在牌型概率候选上又加了两条判定。存活概率相同时，只允许选择能保住抽牌机会的牌。牌库张数及回合状态满足条件时，如果攻击已归零、当前最后一张牌没有抽牌或计数收益、也没有即将够魔力的技能，就结束回合，把普通手牌转为 5 点魔力回收。留在手里的方块不会被计入回魔。
+
+| 配对集 | 已发布策略 | 新候选 | 转胜 | 回退 |
+|---|---:|---:|---:|---:|
+| 筛查与回退复测 411 局 | 391 胜 | 397 胜 | 6 | 0 |
+| 新种子 930001–930128 | 121/128 胜 | 123/128 胜 | 2 | 0 |
+| 新种子 940001–940128 | 125/128 胜 | 125/128 胜 | 0 | 0 |
+| 合计 667 局 | 637 胜 | 645 胜 | 8 | 0 |
+
+与已发布候选相比，667 局净增 8 胜，零回退。最近 256 个新种子中增加 2 胜，零回退。合计扩展从 7,870,338 增至 8,521,276 次，Node CPU 累计从 157.095 秒增至 158.247 秒。合计扩展增加约 8.3%，CPU 读数增加约 0.7%，计时会受运行负载影响。两个新验证批次合计的扩展增加约 7.3%，CPU 读数增加约 10.7%。按同一套牌库分组方式，不分组和分组的 283 局逐局结局、动作步数及终局生命完全一致，分组少展开 1,067,654 个节点。
+
+牌型概率、保抽牌和回魔规则已进入 Ex4-6 离线默认入口。后续复跑发现种子 850010 的旧记录与同源码复跑不符，复测归档已更正。逐局资源与配对记录见[资源策略 667 局实验](../results/aurora-resource-guard-pairs.json)。报告里的牌库洗牌概率仍是近似值，游戏洗牌实现有偏。完整 npm 回归与公开牌型追踪测试通过。
+
+从仓库根目录可复跑三批资源配对实验。
+
+```powershell
+node queens-x/experiments/visible-coverage/bench-aurora-survival.js belief-resource-draw-screen > aurora-resource-screen.jsonl
+node queens-x/experiments/visible-coverage/bench-aurora-survival.js belief-resource-draw-heldout > aurora-resource-heldout-930001.jsonl
+node queens-x/experiments/visible-coverage/bench-aurora-survival.js belief-resource-final-heldout > aurora-resource-heldout-940001.jsonl
 ```
 
 ## 复跑

@@ -41,20 +41,20 @@
       "wins": 300,
       "losses": 20,
       "expansionLimits": 0,
-      "expanded": 3608656,
       "steps": 45483,
-      "simulatedMs": 51050,
-      "nodeCpuMs": 61614
+      "expanded": 3608656,
+      "simulatedMs": 52919,
+      "nodeCpuMs": 63838
     },
     "candidate": {
       "games": 320,
-      "wins": 304,
-      "losses": 16,
+      "wins": 305,
+      "losses": 15,
       "expansionLimits": 0,
-      "expanded": 3821983,
-      "steps": 44626,
-      "simulatedMs": 49959,
-      "nodeCpuMs": 60423
+      "steps": 44707,
+      "expanded": 3829513,
+      "simulatedMs": 53099,
+      "nodeCpuMs": 65251
     }
   },
   "paired": {
@@ -91,11 +91,10 @@
         850056
       ],
       "regressions": [
-        850010,
         850046
       ],
       "baseWins": 59,
-      "candidateWins": 59
+      "candidateWins": 60
     },
     "860001-860064": {
       "gains": [
@@ -117,7 +116,6 @@
   ],
   "regressionSeeds": [
     840006,
-    850010,
     850046
   ],
   "sources": {
@@ -6868,8 +6866,8 @@
         "turn": 3,
         "life": 50,
         "remaining": "",
-        "ms": 114,
-        "cpuMs": 140,
+        "ms": 107,
+        "cpuMs": 109,
         "startHash": "ab2ed1917d315eb5a4339fdc1ca0f7463f00bd5f134b22751ea24dfaec3b5977"
       },
       "candidate": {
@@ -6880,8 +6878,8 @@
         "turn": 3,
         "life": 50,
         "remaining": "",
-        "ms": 73,
-        "cpuMs": 94,
+        "ms": 78,
+        "cpuMs": 109,
         "startHash": "ab2ed1917d315eb5a4339fdc1ca0f7463f00bd5f134b22751ea24dfaec3b5977"
       }
     },
@@ -6903,8 +6901,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 109,
-        "cpuMs": 109,
+        "ms": 124,
+        "cpuMs": 140,
         "startHash": "fa2b46a7d9724888e39de3b1cf31690274ac0ef323d0b7e31b879be4f8b6b856"
       },
       "candidate": {
@@ -6915,8 +6913,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 112,
-        "cpuMs": 157,
+        "ms": 109,
+        "cpuMs": 125,
         "startHash": "fa2b46a7d9724888e39de3b1cf31690274ac0ef323d0b7e31b879be4f8b6b856"
       }
     },
@@ -6938,20 +6936,20 @@
         "turn": 6,
         "life": 35,
         "remaining": "",
-        "ms": 85,
+        "ms": 94,
         "cpuMs": 110,
         "startHash": "7099f0fb7d1584225d6fd57446de3d484e30857eb7cd44dabf7d887e735d892e"
       },
       "candidate": {
         "id": 5406,
         "result": "WIN",
-        "steps": 120,
-        "expanded": 8640,
+        "steps": 121,
+        "expanded": 7160,
         "turn": 6,
-        "life": 30,
+        "life": 35,
         "remaining": "",
-        "ms": 101,
-        "cpuMs": 156,
+        "ms": 95,
+        "cpuMs": 125,
         "startHash": "7099f0fb7d1584225d6fd57446de3d484e30857eb7cd44dabf7d887e735d892e"
       }
     },
@@ -6973,8 +6971,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 79,
-        "cpuMs": 109,
+        "ms": 88,
+        "cpuMs": 125,
         "startHash": "e4af5e17db324437ccd05fb8cc8d411e9444ecf8c6544cebc729e18dd6363fca"
       },
       "candidate": {
@@ -6985,8 +6983,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 103,
-        "cpuMs": 140,
+        "ms": 122,
+        "cpuMs": 110,
         "startHash": "e4af5e17db324437ccd05fb8cc8d411e9444ecf8c6544cebc729e18dd6363fca"
       }
     },
@@ -7008,7 +7006,7 @@
         "turn": 9,
         "life": 43,
         "remaining": "",
-        "ms": 148,
+        "ms": 194,
         "cpuMs": 203,
         "startHash": "5d3f28df8d98370083b4d43daad20e98c8c0f10db6242447ba46124c4a3c594c"
       },
@@ -7020,8 +7018,8 @@
         "turn": 15,
         "life": 50,
         "remaining": "",
-        "ms": 315,
-        "cpuMs": 501,
+        "ms": 299,
+        "cpuMs": 469,
         "startHash": "5d3f28df8d98370083b4d43daad20e98c8c0f10db6242447ba46124c4a3c594c"
       }
     },
@@ -7043,8 +7041,8 @@
         "turn": 8,
         "life": 28,
         "remaining": "",
-        "ms": 120,
-        "cpuMs": 219,
+        "ms": 126,
+        "cpuMs": 203,
         "startHash": "894d7928a0d9b0e1648e570539dc6fde3af8dd0b9d7697885a7d0f36edad5c32"
       },
       "candidate": {
@@ -7055,8 +7053,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 127,
-        "cpuMs": 125,
+        "ms": 132,
+        "cpuMs": 156,
         "startHash": "894d7928a0d9b0e1648e570539dc6fde3af8dd0b9d7697885a7d0f36edad5c32"
       }
     },
@@ -7078,8 +7076,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 88,
-        "cpuMs": 141,
+        "ms": 107,
+        "cpuMs": 125,
         "startHash": "b4818448abf3b3362b235a98e7089f22ee3b96d6c1264047875063a922a6ec47"
       },
       "candidate": {
@@ -7090,8 +7088,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 92,
-        "cpuMs": 93,
+        "ms": 96,
+        "cpuMs": 172,
         "startHash": "b4818448abf3b3362b235a98e7089f22ee3b96d6c1264047875063a922a6ec47"
       }
     },
@@ -7113,8 +7111,8 @@
         "turn": 11,
         "life": 41,
         "remaining": "",
-        "ms": 184,
-        "cpuMs": 234,
+        "ms": 182,
+        "cpuMs": 235,
         "startHash": "8650b06cad9bd51f04dcaf8bf71aa8c6959bac1a25dced83a90c47836ebaaafc"
       },
       "candidate": {
@@ -7125,8 +7123,8 @@
         "turn": 9,
         "life": 41,
         "remaining": "",
-        "ms": 156,
-        "cpuMs": 187,
+        "ms": 152,
+        "cpuMs": 172,
         "startHash": "8650b06cad9bd51f04dcaf8bf71aa8c6959bac1a25dced83a90c47836ebaaafc"
       }
     },
@@ -7148,7 +7146,7 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 128,
+        "ms": 130,
         "cpuMs": 172,
         "startHash": "8d22d3035af361c9c197641824afb34f94e4339f8a826e463f0012b5e84110f1"
       },
@@ -7160,8 +7158,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 134,
-        "cpuMs": 156,
+        "ms": 181,
+        "cpuMs": 204,
         "startHash": "8d22d3035af361c9c197641824afb34f94e4339f8a826e463f0012b5e84110f1"
       }
     },
@@ -7183,20 +7181,20 @@
         "turn": 5,
         "life": 19,
         "remaining": "",
-        "ms": 116,
-        "cpuMs": 126,
+        "ms": 79,
+        "cpuMs": 94,
         "startHash": "9421c5aad25efc08842c424c502595da4c6d551db6c91642c4e0c13e8231b3b1"
       },
       "candidate": {
         "id": 5406,
-        "result": "LOSE",
-        "steps": 14,
-        "expanded": 60,
-        "turn": 2,
-        "life": -23,
-        "remaining": "1/1/1",
-        "ms": 11,
-        "cpuMs": 15,
+        "result": "WIN",
+        "steps": 94,
+        "expanded": 9070,
+        "turn": 5,
+        "life": 19,
+        "remaining": "",
+        "ms": 137,
+        "cpuMs": 265,
         "startHash": "9421c5aad25efc08842c424c502595da4c6d551db6c91642c4e0c13e8231b3b1"
       }
     },
@@ -7218,8 +7216,8 @@
         "turn": 6,
         "life": 37,
         "remaining": "",
-        "ms": 105,
-        "cpuMs": 94,
+        "ms": 117,
+        "cpuMs": 109,
         "startHash": "db856db3d2fca673373727a1aafb318afc7ae8d3ed0723c7b82cc3dff884cf49"
       },
       "candidate": {
@@ -7230,8 +7228,8 @@
         "turn": 7,
         "life": 44,
         "remaining": "",
-        "ms": 129,
-        "cpuMs": 188,
+        "ms": 112,
+        "cpuMs": 172,
         "startHash": "db856db3d2fca673373727a1aafb318afc7ae8d3ed0723c7b82cc3dff884cf49"
       }
     },
@@ -7253,8 +7251,8 @@
         "turn": 8,
         "life": 44,
         "remaining": "",
-        "ms": 155,
-        "cpuMs": 187,
+        "ms": 128,
+        "cpuMs": 125,
         "startHash": "96d6f50798a60c585db383aad1d3cd776de3814d9beb1b16cf9b69534b4b3e90"
       },
       "candidate": {
@@ -7265,8 +7263,8 @@
         "turn": 8,
         "life": 44,
         "remaining": "",
-        "ms": 160,
-        "cpuMs": 203,
+        "ms": 144,
+        "cpuMs": 187,
         "startHash": "96d6f50798a60c585db383aad1d3cd776de3814d9beb1b16cf9b69534b4b3e90"
       }
     },
@@ -7288,7 +7286,7 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 101,
+        "ms": 107,
         "cpuMs": 125,
         "startHash": "ec417c2c5e89cb90c559162f140bc49dd6a6483932a925a1d472cda3676c910b"
       },
@@ -7300,8 +7298,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 67,
-        "cpuMs": 93,
+        "ms": 109,
+        "cpuMs": 141,
         "startHash": "ec417c2c5e89cb90c559162f140bc49dd6a6483932a925a1d472cda3676c910b"
       }
     },
@@ -7323,8 +7321,8 @@
         "turn": 3,
         "life": 0,
         "remaining": "1/1/1",
-        "ms": 38,
-        "cpuMs": 47,
+        "ms": 37,
+        "cpuMs": 32,
         "startHash": "e3c905ef0f94121d36ff602a3a9c8abbfd91405dee456d9abbca7d8b3f55da80"
       },
       "candidate": {
@@ -7336,7 +7334,7 @@
         "life": 0,
         "remaining": "1/1/1",
         "ms": 30,
-        "cpuMs": 31,
+        "cpuMs": 47,
         "startHash": "e3c905ef0f94121d36ff602a3a9c8abbfd91405dee456d9abbca7d8b3f55da80"
       }
     },
@@ -7358,8 +7356,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 149,
-        "cpuMs": 140,
+        "ms": 211,
+        "cpuMs": 218,
         "startHash": "3884f2e343b26e56e3efaf07fe53cd1ecb3e6c7c8fcd4d4382553c55deb56ad9"
       },
       "candidate": {
@@ -7370,8 +7368,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 154,
-        "cpuMs": 156,
+        "ms": 156,
+        "cpuMs": 171,
         "startHash": "3884f2e343b26e56e3efaf07fe53cd1ecb3e6c7c8fcd4d4382553c55deb56ad9"
       }
     },
@@ -7393,7 +7391,7 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 115,
+        "ms": 119,
         "cpuMs": 125,
         "startHash": "4e7c85071074a9df8690c350ec23848db27746f968bb4398ef1d86f70424ce89"
       },
@@ -7405,8 +7403,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 128,
-        "cpuMs": 125,
+        "ms": 201,
+        "cpuMs": 297,
         "startHash": "4e7c85071074a9df8690c350ec23848db27746f968bb4398ef1d86f70424ce89"
       }
     },
@@ -7428,8 +7426,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 202,
-        "cpuMs": 234,
+        "ms": 198,
+        "cpuMs": 312,
         "startHash": "955e55867b7706ef0fb4c8cbe5dcd34e6d0e682261dcf373006ca9a70221f69a"
       },
       "candidate": {
@@ -7440,8 +7438,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 199,
-        "cpuMs": 203,
+        "ms": 200,
+        "cpuMs": 313,
         "startHash": "955e55867b7706ef0fb4c8cbe5dcd34e6d0e682261dcf373006ca9a70221f69a"
       }
     },
@@ -7463,7 +7461,7 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 120,
+        "ms": 110,
         "cpuMs": 141,
         "startHash": "198d7b29f6c5d9c3c5a8bec3eac769ad456803e5f14cbe753ab29bd91b25a97a"
       },
@@ -7475,8 +7473,8 @@
         "turn": 4,
         "life": 46,
         "remaining": "",
-        "ms": 78,
-        "cpuMs": 125,
+        "ms": 85,
+        "cpuMs": 94,
         "startHash": "198d7b29f6c5d9c3c5a8bec3eac769ad456803e5f14cbe753ab29bd91b25a97a"
       }
     },
@@ -7498,8 +7496,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 178,
-        "cpuMs": 187,
+        "ms": 190,
+        "cpuMs": 219,
         "startHash": "9a2793e3e504ca516ab014a1a7d25512e9fc357a3ca63a29b44fa34cc801b23d"
       },
       "candidate": {
@@ -7510,8 +7508,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 76,
-        "cpuMs": 94,
+        "ms": 78,
+        "cpuMs": 140,
         "startHash": "9a2793e3e504ca516ab014a1a7d25512e9fc357a3ca63a29b44fa34cc801b23d"
       }
     },
@@ -7533,8 +7531,8 @@
         "turn": 7,
         "life": 34,
         "remaining": "",
-        "ms": 99,
-        "cpuMs": 125,
+        "ms": 127,
+        "cpuMs": 156,
         "startHash": "e389f89f85f77df55f3afc66fac9d8890ea09009161ccc433edef5eff34c536f"
       },
       "candidate": {
@@ -7545,8 +7543,8 @@
         "turn": 7,
         "life": 26,
         "remaining": "",
-        "ms": 109,
-        "cpuMs": 157,
+        "ms": 153,
+        "cpuMs": 188,
         "startHash": "e389f89f85f77df55f3afc66fac9d8890ea09009161ccc433edef5eff34c536f"
       }
     },
@@ -7568,8 +7566,8 @@
         "turn": 7,
         "life": 31,
         "remaining": "",
-        "ms": 102,
-        "cpuMs": 157,
+        "ms": 105,
+        "cpuMs": 141,
         "startHash": "34614d5444a5bccff52a9ca224777295fe7668c689ebb1a956042a8914dffe45"
       },
       "candidate": {
@@ -7580,8 +7578,8 @@
         "turn": 8,
         "life": 41,
         "remaining": "",
-        "ms": 120,
-        "cpuMs": 109,
+        "ms": 145,
+        "cpuMs": 219,
         "startHash": "34614d5444a5bccff52a9ca224777295fe7668c689ebb1a956042a8914dffe45"
       }
     },
@@ -7603,7 +7601,7 @@
         "turn": 5,
         "life": 39,
         "remaining": "",
-        "ms": 89,
+        "ms": 112,
         "cpuMs": 125,
         "startHash": "5b09367ed7f604a3cc84a79aef47e17c7f96d0c8beff9e5640b7eef77717a4b1"
       },
@@ -7615,8 +7613,8 @@
         "turn": 5,
         "life": 39,
         "remaining": "",
-        "ms": 104,
-        "cpuMs": 110,
+        "ms": 149,
+        "cpuMs": 219,
         "startHash": "5b09367ed7f604a3cc84a79aef47e17c7f96d0c8beff9e5640b7eef77717a4b1"
       }
     },
@@ -7638,8 +7636,8 @@
         "turn": 7,
         "life": 34,
         "remaining": "",
-        "ms": 109,
-        "cpuMs": 125,
+        "ms": 161,
+        "cpuMs": 219,
         "startHash": "cfb05d9fb9e503b71310a8e34d6cbd7a15322fc95ad139524d66402866ec5fda"
       },
       "candidate": {
@@ -7650,8 +7648,8 @@
         "turn": 5,
         "life": 29,
         "remaining": "",
-        "ms": 79,
-        "cpuMs": 94,
+        "ms": 70,
+        "cpuMs": 62,
         "startHash": "cfb05d9fb9e503b71310a8e34d6cbd7a15322fc95ad139524d66402866ec5fda"
       }
     },
@@ -7673,8 +7671,8 @@
         "turn": 5,
         "life": 24,
         "remaining": "",
-        "ms": 71,
-        "cpuMs": 93,
+        "ms": 67,
+        "cpuMs": 141,
         "startHash": "fefb5bc1d86e5102684c6397542775899e08c2590446bb0339aa4689fe5e0da6"
       },
       "candidate": {
@@ -7685,8 +7683,8 @@
         "turn": 6,
         "life": 24,
         "remaining": "",
-        "ms": 95,
-        "cpuMs": 125,
+        "ms": 94,
+        "cpuMs": 141,
         "startHash": "fefb5bc1d86e5102684c6397542775899e08c2590446bb0339aa4689fe5e0da6"
       }
     },
@@ -7708,8 +7706,8 @@
         "turn": 5,
         "life": 35,
         "remaining": "",
-        "ms": 122,
-        "cpuMs": 203,
+        "ms": 94,
+        "cpuMs": 125,
         "startHash": "290316eab6462518af37a970207d17fc0ab7e27063acd6c6568985a0a5e703ef"
       },
       "candidate": {
@@ -7720,8 +7718,8 @@
         "turn": 5,
         "life": 35,
         "remaining": "",
-        "ms": 88,
-        "cpuMs": 78,
+        "ms": 90,
+        "cpuMs": 94,
         "startHash": "290316eab6462518af37a970207d17fc0ab7e27063acd6c6568985a0a5e703ef"
       }
     },
@@ -7743,8 +7741,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 84,
-        "cpuMs": 203,
+        "ms": 116,
+        "cpuMs": 141,
         "startHash": "2859c1b7219ab96e34b640bb6e5fcb685e6b450608cc11e499f1ca19a0501c2e"
       },
       "candidate": {
@@ -7755,8 +7753,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 101,
-        "cpuMs": 109,
+        "ms": 104,
+        "cpuMs": 141,
         "startHash": "2859c1b7219ab96e34b640bb6e5fcb685e6b450608cc11e499f1ca19a0501c2e"
       }
     },
@@ -7778,8 +7776,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 86,
-        "cpuMs": 125,
+        "ms": 148,
+        "cpuMs": 266,
         "startHash": "bdb5ccf3c1b5a7527602fcfcce07b36117bc52b37807eae9d20621d00017248c"
       },
       "candidate": {
@@ -7790,8 +7788,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 84,
-        "cpuMs": 109,
+        "ms": 81,
+        "cpuMs": 94,
         "startHash": "bdb5ccf3c1b5a7527602fcfcce07b36117bc52b37807eae9d20621d00017248c"
       }
     },
@@ -7813,7 +7811,7 @@
         "turn": 4,
         "life": 48,
         "remaining": "",
-        "ms": 58,
+        "ms": 60,
         "cpuMs": 63,
         "startHash": "d63d3a4dab92cf52eeeca34f671152fde51183ff0fda58b91e9465179a7a5434"
       },
@@ -7825,8 +7823,8 @@
         "turn": 4,
         "life": 48,
         "remaining": "",
-        "ms": 58,
-        "cpuMs": 46,
+        "ms": 75,
+        "cpuMs": 140,
         "startHash": "d63d3a4dab92cf52eeeca34f671152fde51183ff0fda58b91e9465179a7a5434"
       }
     },
@@ -7848,7 +7846,7 @@
         "turn": 2,
         "life": -20,
         "remaining": "1/1/1",
-        "ms": 13,
+        "ms": 14,
         "cpuMs": 47,
         "startHash": "404a0eba5cd695be43fa3ac2966267603e32c5ca885e3d51e41d988f31decee1"
       },
@@ -7861,7 +7859,7 @@
         "life": -20,
         "remaining": "1/1/1",
         "ms": 13,
-        "cpuMs": 32,
+        "cpuMs": 16,
         "startHash": "404a0eba5cd695be43fa3ac2966267603e32c5ca885e3d51e41d988f31decee1"
       }
     },
@@ -7883,8 +7881,8 @@
         "turn": 4,
         "life": 24,
         "remaining": "",
-        "ms": 53,
-        "cpuMs": 78,
+        "ms": 64,
+        "cpuMs": 94,
         "startHash": "5c8dc0741d3062602beefa5897fefc3545b26a9148c1826a15dd7d093d75fd4b"
       },
       "candidate": {
@@ -7895,8 +7893,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 87,
-        "cpuMs": 78,
+        "ms": 96,
+        "cpuMs": 218,
         "startHash": "5c8dc0741d3062602beefa5897fefc3545b26a9148c1826a15dd7d093d75fd4b"
       }
     },
@@ -7918,8 +7916,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 130,
-        "cpuMs": 172,
+        "ms": 366,
+        "cpuMs": 829,
         "startHash": "c3803da572d296a3d99a5130cd549f19c85f200095246ab8a18604aad5167224"
       },
       "candidate": {
@@ -7930,8 +7928,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 120,
-        "cpuMs": 141,
+        "ms": 257,
+        "cpuMs": 281,
         "startHash": "c3803da572d296a3d99a5130cd549f19c85f200095246ab8a18604aad5167224"
       }
     },
@@ -7953,8 +7951,8 @@
         "turn": 5,
         "life": 26,
         "remaining": "",
-        "ms": 74,
-        "cpuMs": 78,
+        "ms": 142,
+        "cpuMs": 187,
         "startHash": "aad4f83466dcd10750ba08a56b3888482e652d8737257ce26c2347993f084fe6"
       },
       "candidate": {
@@ -7965,8 +7963,8 @@
         "turn": 5,
         "life": 26,
         "remaining": "",
-        "ms": 82,
-        "cpuMs": 110,
+        "ms": 216,
+        "cpuMs": 203,
         "startHash": "aad4f83466dcd10750ba08a56b3888482e652d8737257ce26c2347993f084fe6"
       }
     },
@@ -7988,7 +7986,7 @@
         "turn": 8,
         "life": 39,
         "remaining": "",
-        "ms": 154,
+        "ms": 193,
         "cpuMs": 219,
         "startHash": "aa03f4e8ec4485cfed08057303f0cae2eecbd5f9c98c79795729e315f2491b48"
       },
@@ -8000,8 +7998,8 @@
         "turn": 5,
         "life": 24,
         "remaining": "",
-        "ms": 70,
-        "cpuMs": 141,
+        "ms": 88,
+        "cpuMs": 172,
         "startHash": "aa03f4e8ec4485cfed08057303f0cae2eecbd5f9c98c79795729e315f2491b48"
       }
     },
@@ -8023,8 +8021,8 @@
         "turn": 4,
         "life": 18,
         "remaining": "",
-        "ms": 65,
-        "cpuMs": 94,
+        "ms": 73,
+        "cpuMs": 78,
         "startHash": "6f5ea53fb225677c64753e044283c5ed9e8833cdb9b0740c449f85915352eeb1"
       },
       "candidate": {
@@ -8035,8 +8033,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 169,
-        "cpuMs": 250,
+        "ms": 159,
+        "cpuMs": 156,
         "startHash": "6f5ea53fb225677c64753e044283c5ed9e8833cdb9b0740c449f85915352eeb1"
       }
     },
@@ -8058,8 +8056,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 129,
-        "cpuMs": 157,
+        "ms": 125,
+        "cpuMs": 171,
         "startHash": "8a19e869b719bcccc9d447d4a627d3ea817b7bedaca22a09e6d0ed94c5850680"
       },
       "candidate": {
@@ -8070,8 +8068,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 141,
-        "cpuMs": 172,
+        "ms": 138,
+        "cpuMs": 125,
         "startHash": "8a19e869b719bcccc9d447d4a627d3ea817b7bedaca22a09e6d0ed94c5850680"
       }
     },
@@ -8093,7 +8091,7 @@
         "turn": 2,
         "life": -8,
         "remaining": "1/1/1",
-        "ms": 16,
+        "ms": 18,
         "cpuMs": 15,
         "startHash": "9853ad3f1bbadae144ed7b21235072af716049e4a54c6a579990d9f06e151f5e"
       },
@@ -8105,8 +8103,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 82,
-        "cpuMs": 78,
+        "ms": 79,
+        "cpuMs": 93,
         "startHash": "9853ad3f1bbadae144ed7b21235072af716049e4a54c6a579990d9f06e151f5e"
       }
     },
@@ -8128,8 +8126,8 @@
         "turn": 5,
         "life": 24,
         "remaining": "",
-        "ms": 77,
-        "cpuMs": 63,
+        "ms": 121,
+        "cpuMs": 187,
         "startHash": "5317eeca59f916b6e2f9c9ca1a108f76258a626ac65152be8aa17d920e92a7e2"
       },
       "candidate": {
@@ -8140,8 +8138,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 93,
-        "cpuMs": 125,
+        "ms": 162,
+        "cpuMs": 251,
         "startHash": "5317eeca59f916b6e2f9c9ca1a108f76258a626ac65152be8aa17d920e92a7e2"
       }
     },
@@ -8163,8 +8161,8 @@
         "turn": 13,
         "life": 50,
         "remaining": "",
-        "ms": 511,
-        "cpuMs": 641,
+        "ms": 257,
+        "cpuMs": 281,
         "startHash": "e1d4c389b3c9006ca4e348e6a1be06c889c7fac05cfb1f341df4b8e61b135612"
       },
       "candidate": {
@@ -8175,8 +8173,8 @@
         "turn": 7,
         "life": 34,
         "remaining": "",
-        "ms": 124,
-        "cpuMs": 204,
+        "ms": 119,
+        "cpuMs": 172,
         "startHash": "e1d4c389b3c9006ca4e348e6a1be06c889c7fac05cfb1f341df4b8e61b135612"
       }
     },
@@ -8198,8 +8196,8 @@
         "turn": 9,
         "life": 39,
         "remaining": "",
-        "ms": 226,
-        "cpuMs": 235,
+        "ms": 153,
+        "cpuMs": 219,
         "startHash": "5a104dd34f76973016e8a50e1bd59c680adc44da7b36fe55bdc2a265fd6857f2"
       },
       "candidate": {
@@ -8210,8 +8208,8 @@
         "turn": 7,
         "life": 32,
         "remaining": "",
-        "ms": 175,
-        "cpuMs": 218,
+        "ms": 103,
+        "cpuMs": 141,
         "startHash": "5a104dd34f76973016e8a50e1bd59c680adc44da7b36fe55bdc2a265fd6857f2"
       }
     },
@@ -8233,7 +8231,7 @@
         "turn": 11,
         "life": 42,
         "remaining": "",
-        "ms": 207,
+        "ms": 188,
         "cpuMs": 234,
         "startHash": "919efbea77dd14a03b7036e90db76f0de1cd85bbc008b3cc2e121db5e5bb5710"
       },
@@ -8245,8 +8243,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 196,
-        "cpuMs": 188,
+        "ms": 162,
+        "cpuMs": 219,
         "startHash": "919efbea77dd14a03b7036e90db76f0de1cd85bbc008b3cc2e121db5e5bb5710"
       }
     },
@@ -8268,7 +8266,7 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 76,
+        "ms": 73,
         "cpuMs": 78,
         "startHash": "699db9c38c9dead35dcdadcc28fdf345c2d0eac86f369f0bd1cfdf6e1099f485"
       },
@@ -8280,8 +8278,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 74,
-        "cpuMs": 78,
+        "ms": 77,
+        "cpuMs": 109,
         "startHash": "699db9c38c9dead35dcdadcc28fdf345c2d0eac86f369f0bd1cfdf6e1099f485"
       }
     },
@@ -8303,8 +8301,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 84,
-        "cpuMs": 141,
+        "ms": 118,
+        "cpuMs": 219,
         "startHash": "cd98dba6cd14cdfd7992f18b5f3874f33d4f02d7a2c40df8feb1221e32872fd0"
       },
       "candidate": {
@@ -8315,7 +8313,7 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 101,
+        "ms": 83,
         "cpuMs": 125,
         "startHash": "cd98dba6cd14cdfd7992f18b5f3874f33d4f02d7a2c40df8feb1221e32872fd0"
       }
@@ -8338,8 +8336,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 144,
-        "cpuMs": 156,
+        "ms": 95,
+        "cpuMs": 110,
         "startHash": "0c4508a33e5507b63a70f0a126b4cb421c9c801df0a2c49ef7031ef7a724d44c"
       },
       "candidate": {
@@ -8350,8 +8348,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 122,
-        "cpuMs": 109,
+        "ms": 105,
+        "cpuMs": 126,
         "startHash": "0c4508a33e5507b63a70f0a126b4cb421c9c801df0a2c49ef7031ef7a724d44c"
       }
     },
@@ -8373,8 +8371,8 @@
         "turn": 9,
         "life": 41,
         "remaining": "",
-        "ms": 159,
-        "cpuMs": 203,
+        "ms": 156,
+        "cpuMs": 172,
         "startHash": "2c23a0f1af242ec45c8ae741d17ec0cd8de22340f4db2d7296750f2dd9507621"
       },
       "candidate": {
@@ -8385,8 +8383,8 @@
         "turn": 9,
         "life": 29,
         "remaining": "",
-        "ms": 166,
-        "cpuMs": 234,
+        "ms": 139,
+        "cpuMs": 140,
         "startHash": "2c23a0f1af242ec45c8ae741d17ec0cd8de22340f4db2d7296750f2dd9507621"
       }
     },
@@ -8408,8 +8406,8 @@
         "turn": 7,
         "life": 41,
         "remaining": "",
-        "ms": 138,
-        "cpuMs": 219,
+        "ms": 148,
+        "cpuMs": 156,
         "startHash": "c41504f3fe3c34bbb934fd5d2cc47582776311b09597f77b899bf335dcf95f0b"
       },
       "candidate": {
@@ -8420,8 +8418,8 @@
         "turn": 7,
         "life": 48,
         "remaining": "",
-        "ms": 124,
-        "cpuMs": 141,
+        "ms": 122,
+        "cpuMs": 157,
         "startHash": "c41504f3fe3c34bbb934fd5d2cc47582776311b09597f77b899bf335dcf95f0b"
       }
     },
@@ -8443,8 +8441,8 @@
         "turn": 11,
         "life": 35,
         "remaining": "",
-        "ms": 239,
-        "cpuMs": 297,
+        "ms": 207,
+        "cpuMs": 234,
         "startHash": "cb97830879611eab43e42f73b9401a40124c414d25d4356b0a67d68de8a158ac"
       },
       "candidate": {
@@ -8455,8 +8453,8 @@
         "turn": 3,
         "life": -1,
         "remaining": "1/1/1",
-        "ms": 71,
-        "cpuMs": 109,
+        "ms": 29,
+        "cpuMs": 47,
         "startHash": "cb97830879611eab43e42f73b9401a40124c414d25d4356b0a67d68de8a158ac"
       }
     },
@@ -8478,8 +8476,8 @@
         "turn": 8,
         "life": 40,
         "remaining": "",
-        "ms": 150,
-        "cpuMs": 172,
+        "ms": 136,
+        "cpuMs": 187,
         "startHash": "4285955027a30b470fc61174293b3eb345d4a297b492be04de0466b905f1df68"
       },
       "candidate": {
@@ -8490,8 +8488,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 180,
-        "cpuMs": 188,
+        "ms": 149,
+        "cpuMs": 157,
         "startHash": "4285955027a30b470fc61174293b3eb345d4a297b492be04de0466b905f1df68"
       }
     },
@@ -8513,8 +8511,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 200,
-        "cpuMs": 219,
+        "ms": 172,
+        "cpuMs": 172,
         "startHash": "3ce3c4b745f7e424a6021de3aa9d7b541e85937a45c733a3716f9d002bddc358"
       },
       "candidate": {
@@ -8525,8 +8523,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 167,
-        "cpuMs": 219,
+        "ms": 109,
+        "cpuMs": 140,
         "startHash": "3ce3c4b745f7e424a6021de3aa9d7b541e85937a45c733a3716f9d002bddc358"
       }
     },
@@ -8548,8 +8546,8 @@
         "turn": 6,
         "life": 34,
         "remaining": "",
-        "ms": 122,
-        "cpuMs": 141,
+        "ms": 100,
+        "cpuMs": 172,
         "startHash": "1e628fcd3af6741b4a351fbaadac7aba67d1ce601c91e338024ec752eabe08d1"
       },
       "candidate": {
@@ -8560,8 +8558,8 @@
         "turn": 12,
         "life": 36,
         "remaining": "",
-        "ms": 301,
-        "cpuMs": 360,
+        "ms": 238,
+        "cpuMs": 266,
         "startHash": "1e628fcd3af6741b4a351fbaadac7aba67d1ce601c91e338024ec752eabe08d1"
       }
     },
@@ -8583,8 +8581,8 @@
         "turn": 8,
         "life": 32,
         "remaining": "",
-        "ms": 189,
-        "cpuMs": 235,
+        "ms": 170,
+        "cpuMs": 172,
         "startHash": "bd974d8097dc02ab741741c7089fd504e16113a38e2330aab7b0e927e4829faa"
       },
       "candidate": {
@@ -8595,8 +8593,8 @@
         "turn": 8,
         "life": 32,
         "remaining": "",
-        "ms": 199,
-        "cpuMs": 219,
+        "ms": 146,
+        "cpuMs": 156,
         "startHash": "bd974d8097dc02ab741741c7089fd504e16113a38e2330aab7b0e927e4829faa"
       }
     },
@@ -8618,8 +8616,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 141,
-        "cpuMs": 141,
+        "ms": 152,
+        "cpuMs": 188,
         "startHash": "c9ca10f17e186ba26947aefc58180a71020d1f54464ac1f286aa8a52d7d94b79"
       },
       "candidate": {
@@ -8630,8 +8628,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 166,
-        "cpuMs": 203,
+        "ms": 161,
+        "cpuMs": 234,
         "startHash": "c9ca10f17e186ba26947aefc58180a71020d1f54464ac1f286aa8a52d7d94b79"
       }
     },
@@ -8653,8 +8651,8 @@
         "turn": 6,
         "life": 45,
         "remaining": "",
-        "ms": 125,
-        "cpuMs": 157,
+        "ms": 114,
+        "cpuMs": 109,
         "startHash": "388f28128b5b98c846a7e58d40789cc74a3b1844c52eee9198773a23ac71036f"
       },
       "candidate": {
@@ -8665,8 +8663,8 @@
         "turn": 6,
         "life": 45,
         "remaining": "",
-        "ms": 133,
-        "cpuMs": 156,
+        "ms": 106,
+        "cpuMs": 110,
         "startHash": "388f28128b5b98c846a7e58d40789cc74a3b1844c52eee9198773a23ac71036f"
       }
     },
@@ -8688,8 +8686,8 @@
         "turn": 13,
         "life": 50,
         "remaining": "",
-        "ms": 317,
-        "cpuMs": 312,
+        "ms": 267,
+        "cpuMs": 265,
         "startHash": "172d8c7d98760aa9e0ced0dab2b244615ea58c053c7a4fc8dbdaca7b73960551"
       },
       "candidate": {
@@ -8700,8 +8698,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 206,
-        "cpuMs": 234,
+        "ms": 170,
+        "cpuMs": 172,
         "startHash": "172d8c7d98760aa9e0ced0dab2b244615ea58c053c7a4fc8dbdaca7b73960551"
       }
     },
@@ -8723,8 +8721,8 @@
         "turn": 3,
         "life": -7,
         "remaining": "1/1/1",
-        "ms": 31,
-        "cpuMs": 31,
+        "ms": 26,
+        "cpuMs": 63,
         "startHash": "4f2ead08a35b2779cdb1b773c7ff66c281a4340b727d63352d32d5ba1808a739"
       },
       "candidate": {
@@ -8735,8 +8733,8 @@
         "turn": 3,
         "life": -7,
         "remaining": "1/1/1",
-        "ms": 31,
-        "cpuMs": 47,
+        "ms": 30,
+        "cpuMs": 63,
         "startHash": "4f2ead08a35b2779cdb1b773c7ff66c281a4340b727d63352d32d5ba1808a739"
       }
     },
@@ -8758,8 +8756,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 119,
-        "cpuMs": 125,
+        "ms": 114,
+        "cpuMs": 203,
         "startHash": "e8c4e03048af418ae83fa8eef7b2fe0fe179a11a494c2004cace6c83f2e7a2ef"
       },
       "candidate": {
@@ -8770,8 +8768,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 112,
-        "cpuMs": 141,
+        "ms": 86,
+        "cpuMs": 78,
         "startHash": "e8c4e03048af418ae83fa8eef7b2fe0fe179a11a494c2004cace6c83f2e7a2ef"
       }
     },
@@ -8793,8 +8791,8 @@
         "turn": 3,
         "life": -16,
         "remaining": "1/1/1",
-        "ms": 27,
-        "cpuMs": 32,
+        "ms": 25,
+        "cpuMs": 78,
         "startHash": "bc6e3461067969bf78351f6e52816cd27c6b67d686031a227634e2254ffd7671"
       },
       "candidate": {
@@ -8805,8 +8803,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 109,
-        "cpuMs": 125,
+        "ms": 97,
+        "cpuMs": 141,
         "startHash": "bc6e3461067969bf78351f6e52816cd27c6b67d686031a227634e2254ffd7671"
       }
     },
@@ -8828,7 +8826,7 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 176,
+        "ms": 154,
         "cpuMs": 172,
         "startHash": "0680849f2419344d52c7115ef83e61ba3317836209a0d0393e9a11966f10092d"
       },
@@ -8840,8 +8838,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 151,
-        "cpuMs": 187,
+        "ms": 124,
+        "cpuMs": 125,
         "startHash": "0680849f2419344d52c7115ef83e61ba3317836209a0d0393e9a11966f10092d"
       }
     },
@@ -8863,7 +8861,7 @@
         "turn": 12,
         "life": 50,
         "remaining": "",
-        "ms": 388,
+        "ms": 353,
         "cpuMs": 391,
         "startHash": "2059ebb1037fdc4077f48c06e8078ae0a8d2611ad475129c94bd783edc00aadb"
       },
@@ -8875,8 +8873,8 @@
         "turn": 7,
         "life": 41,
         "remaining": "",
-        "ms": 179,
-        "cpuMs": 172,
+        "ms": 151,
+        "cpuMs": 157,
         "startHash": "2059ebb1037fdc4077f48c06e8078ae0a8d2611ad475129c94bd783edc00aadb"
       }
     },
@@ -8898,8 +8896,8 @@
         "turn": 8,
         "life": 47,
         "remaining": "",
-        "ms": 223,
-        "cpuMs": 235,
+        "ms": 220,
+        "cpuMs": 234,
         "startHash": "cb79538153351fbc172b47d6e2eeee7983fdd7c917d76617d17ae5a66a992f2f"
       },
       "candidate": {
@@ -8910,8 +8908,8 @@
         "turn": 8,
         "life": 47,
         "remaining": "",
-        "ms": 233,
-        "cpuMs": 265,
+        "ms": 170,
+        "cpuMs": 172,
         "startHash": "cb79538153351fbc172b47d6e2eeee7983fdd7c917d76617d17ae5a66a992f2f"
       }
     },
@@ -8933,8 +8931,8 @@
         "turn": 4,
         "life": 27,
         "remaining": "",
-        "ms": 65,
-        "cpuMs": 63,
+        "ms": 97,
+        "cpuMs": 109,
         "startHash": "475a0330df5b2e386d9952bd2d28e3773c484bbb70fb1b9c0d3e5e074a3680f5"
       },
       "candidate": {
@@ -8945,8 +8943,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 217,
-        "cpuMs": 281,
+        "ms": 240,
+        "cpuMs": 265,
         "startHash": "475a0330df5b2e386d9952bd2d28e3773c484bbb70fb1b9c0d3e5e074a3680f5"
       }
     },
@@ -8968,8 +8966,8 @@
         "turn": 13,
         "life": 50,
         "remaining": "",
-        "ms": 325,
-        "cpuMs": 422,
+        "ms": 291,
+        "cpuMs": 344,
         "startHash": "4304f61e07415acc38cc8dfa40a873cc69df957e84c10138b84863223ff5b9be"
       },
       "candidate": {
@@ -8980,8 +8978,8 @@
         "turn": 11,
         "life": 49,
         "remaining": "",
-        "ms": 266,
-        "cpuMs": 265,
+        "ms": 228,
+        "cpuMs": 313,
         "startHash": "4304f61e07415acc38cc8dfa40a873cc69df957e84c10138b84863223ff5b9be"
       }
     },
@@ -9003,8 +9001,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 385,
-        "cpuMs": 453,
+        "ms": 259,
+        "cpuMs": 313,
         "startHash": "c716ae9eaa0d4a06200c561673439fa0e8cb94f223d70ae262deda825fcf486e"
       },
       "candidate": {
@@ -9015,8 +9013,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 179,
-        "cpuMs": 219,
+        "ms": 141,
+        "cpuMs": 157,
         "startHash": "c716ae9eaa0d4a06200c561673439fa0e8cb94f223d70ae262deda825fcf486e"
       }
     },
@@ -9038,8 +9036,8 @@
         "turn": 7,
         "life": 29,
         "remaining": "",
-        "ms": 167,
-        "cpuMs": 171,
+        "ms": 143,
+        "cpuMs": 141,
         "startHash": "058aa40ec71743eb71a3708e9b98da9a9fdd8a9261eb586eccc710574ca33f03"
       },
       "candidate": {
@@ -9050,8 +9048,8 @@
         "turn": 7,
         "life": 34,
         "remaining": "",
-        "ms": 175,
-        "cpuMs": 172,
+        "ms": 150,
+        "cpuMs": 157,
         "startHash": "058aa40ec71743eb71a3708e9b98da9a9fdd8a9261eb586eccc710574ca33f03"
       }
     },
@@ -9073,8 +9071,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 157,
-        "cpuMs": 203,
+        "ms": 144,
+        "cpuMs": 172,
         "startHash": "651a6f0a5e22b34bd157a0899bec4b4f5046d82d6c4ec9398377da833a8eb2d7"
       },
       "candidate": {
@@ -9085,8 +9083,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 175,
-        "cpuMs": 171,
+        "ms": 166,
+        "cpuMs": 188,
         "startHash": "651a6f0a5e22b34bd157a0899bec4b4f5046d82d6c4ec9398377da833a8eb2d7"
       }
     },
@@ -9108,8 +9106,8 @@
         "turn": 6,
         "life": 36,
         "remaining": "",
-        "ms": 168,
-        "cpuMs": 187,
+        "ms": 110,
+        "cpuMs": 110,
         "startHash": "cf065afa34a3d617c622bb029e883250677416831ba664d2a64577d911886742"
       },
       "candidate": {
@@ -9120,8 +9118,8 @@
         "turn": 5,
         "life": 31,
         "remaining": "",
-        "ms": 134,
-        "cpuMs": 156,
+        "ms": 90,
+        "cpuMs": 111,
         "startHash": "cf065afa34a3d617c622bb029e883250677416831ba664d2a64577d911886742"
       }
     },
@@ -9143,8 +9141,8 @@
         "turn": 6,
         "life": 45,
         "remaining": "",
-        "ms": 129,
-        "cpuMs": 140,
+        "ms": 117,
+        "cpuMs": 156,
         "startHash": "9c558f6574c5c517beb487c70c16eaca0109798e29cece8dbee8142d4f5f8e89"
       },
       "candidate": {
@@ -9155,8 +9153,8 @@
         "turn": 5,
         "life": 16,
         "remaining": "",
-        "ms": 136,
-        "cpuMs": 234,
+        "ms": 93,
+        "cpuMs": 109,
         "startHash": "9c558f6574c5c517beb487c70c16eaca0109798e29cece8dbee8142d4f5f8e89"
       }
     },
@@ -9178,8 +9176,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 108,
-        "cpuMs": 141,
+        "ms": 102,
+        "cpuMs": 125,
         "startHash": "eaec801a73031c3a1231dab53fead0f399e6cebc2d9d10cd733294f2f0a9faf9"
       },
       "candidate": {
@@ -9190,8 +9188,8 @@
         "turn": 3,
         "life": 50,
         "remaining": "",
-        "ms": 136,
-        "cpuMs": 171,
+        "ms": 311,
+        "cpuMs": 906,
         "startHash": "eaec801a73031c3a1231dab53fead0f399e6cebc2d9d10cd733294f2f0a9faf9"
       }
     },
@@ -9213,8 +9211,8 @@
         "turn": 8,
         "life": 45,
         "remaining": "",
-        "ms": 294,
-        "cpuMs": 328,
+        "ms": 190,
+        "cpuMs": 235,
         "startHash": "ecd52f935b367be1635a3f2795c583c202012ebb77ee06f821092c2c179aea87"
       },
       "candidate": {
@@ -9225,8 +9223,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 148,
-        "cpuMs": 188,
+        "ms": 138,
+        "cpuMs": 172,
         "startHash": "ecd52f935b367be1635a3f2795c583c202012ebb77ee06f821092c2c179aea87"
       }
     },
@@ -9248,8 +9246,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 291,
-        "cpuMs": 391,
+        "ms": 277,
+        "cpuMs": 312,
         "startHash": "4a06c7c3652cda9bb2dfa052739560fab62cd303a134f214364fa7a8a59d3c28"
       },
       "candidate": {
@@ -9260,8 +9258,8 @@
         "turn": 7,
         "life": 28,
         "remaining": "",
-        "ms": 140,
-        "cpuMs": 250,
+        "ms": 148,
+        "cpuMs": 156,
         "startHash": "4a06c7c3652cda9bb2dfa052739560fab62cd303a134f214364fa7a8a59d3c28"
       }
     },
@@ -9283,8 +9281,8 @@
         "turn": 7,
         "life": 34,
         "remaining": "",
-        "ms": 196,
-        "cpuMs": 219,
+        "ms": 142,
+        "cpuMs": 140,
         "startHash": "4b5ea0b623a4529d797eb292d695d6ff3217b67e435aadfe3321b568cc4b5bcb"
       },
       "candidate": {
@@ -9295,7 +9293,7 @@
         "turn": 5,
         "life": 49,
         "remaining": "",
-        "ms": 83,
+        "ms": 97,
         "cpuMs": 94,
         "startHash": "4b5ea0b623a4529d797eb292d695d6ff3217b67e435aadfe3321b568cc4b5bcb"
       }
@@ -9318,8 +9316,8 @@
         "turn": 9,
         "life": 49,
         "remaining": "",
-        "ms": 200,
-        "cpuMs": 280,
+        "ms": 177,
+        "cpuMs": 234,
         "startHash": "6b03f5470283666750932929fea0c4cbb716328e6a4ab3e68dd2081de6b4cc3d"
       },
       "candidate": {
@@ -9330,8 +9328,8 @@
         "turn": 6,
         "life": 27,
         "remaining": "",
-        "ms": 134,
-        "cpuMs": 172,
+        "ms": 94,
+        "cpuMs": 94,
         "startHash": "6b03f5470283666750932929fea0c4cbb716328e6a4ab3e68dd2081de6b4cc3d"
       }
     },
@@ -9353,8 +9351,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 129,
-        "cpuMs": 156,
+        "ms": 131,
+        "cpuMs": 125,
         "startHash": "859c02b4b5c66c46e092289c44e08c5564ff679292190e14ca62d3bcd8aa9c0f"
       },
       "candidate": {
@@ -9365,8 +9363,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 153,
-        "cpuMs": 250,
+        "ms": 140,
+        "cpuMs": 203,
         "startHash": "859c02b4b5c66c46e092289c44e08c5564ff679292190e14ca62d3bcd8aa9c0f"
       }
     },
@@ -9388,8 +9386,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 98,
-        "cpuMs": 125,
+        "ms": 151,
+        "cpuMs": 140,
         "startHash": "d46b650ce193f65eb1755faa5826191180b4b37bbd9593218dca93c9af7fde67"
       },
       "candidate": {
@@ -9400,8 +9398,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 106,
-        "cpuMs": 109,
+        "ms": 91,
+        "cpuMs": 110,
         "startHash": "d46b650ce193f65eb1755faa5826191180b4b37bbd9593218dca93c9af7fde67"
       }
     },
@@ -9423,8 +9421,8 @@
         "turn": 14,
         "life": 50,
         "remaining": "",
-        "ms": 265,
-        "cpuMs": 344,
+        "ms": 341,
+        "cpuMs": 422,
         "startHash": "6600ab1c39bb1c4d97469b5770b0b7a11dd713b19c4894ead9c3ef29295cc187"
       },
       "candidate": {
@@ -9435,8 +9433,8 @@
         "turn": 7,
         "life": 47,
         "remaining": "",
-        "ms": 111,
-        "cpuMs": 140,
+        "ms": 130,
+        "cpuMs": 156,
         "startHash": "6600ab1c39bb1c4d97469b5770b0b7a11dd713b19c4894ead9c3ef29295cc187"
       }
     },
@@ -9458,8 +9456,8 @@
         "turn": 5,
         "life": 21,
         "remaining": "",
-        "ms": 68,
-        "cpuMs": 94,
+        "ms": 91,
+        "cpuMs": 125,
         "startHash": "eab2a3ec5d2a8a6099cc1c32ca42453b41a632a445d7858c55ebdb48659f2fd8"
       },
       "candidate": {
@@ -9470,8 +9468,8 @@
         "turn": 6,
         "life": 31,
         "remaining": "",
-        "ms": 162,
-        "cpuMs": 235,
+        "ms": 158,
+        "cpuMs": 173,
         "startHash": "eab2a3ec5d2a8a6099cc1c32ca42453b41a632a445d7858c55ebdb48659f2fd8"
       }
     },
@@ -9493,8 +9491,8 @@
         "turn": 5,
         "life": 26,
         "remaining": "",
-        "ms": 80,
-        "cpuMs": 110,
+        "ms": 95,
+        "cpuMs": 141,
         "startHash": "03151f90e52a4bf97516b3418c4bc465dd9c97a40f67179410b7b24765321cf5"
       },
       "candidate": {
@@ -9505,8 +9503,8 @@
         "turn": 5,
         "life": 26,
         "remaining": "",
-        "ms": 117,
-        "cpuMs": 125,
+        "ms": 129,
+        "cpuMs": 172,
         "startHash": "03151f90e52a4bf97516b3418c4bc465dd9c97a40f67179410b7b24765321cf5"
       }
     },
@@ -9528,8 +9526,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 129,
-        "cpuMs": 125,
+        "ms": 204,
+        "cpuMs": 203,
         "startHash": "262cb405b2f3f7a22e4cc4581b56853c252be79f8781cc7e10e537df2d737c3b"
       },
       "candidate": {
@@ -9540,8 +9538,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 185,
-        "cpuMs": 250,
+        "ms": 184,
+        "cpuMs": 266,
         "startHash": "262cb405b2f3f7a22e4cc4581b56853c252be79f8781cc7e10e537df2d737c3b"
       }
     },
@@ -9563,8 +9561,8 @@
         "turn": 5,
         "life": 25,
         "remaining": "",
-        "ms": 87,
-        "cpuMs": 94,
+        "ms": 83,
+        "cpuMs": 125,
         "startHash": "ec95fa055be40431b2fb3fab2276ca0d87b7a2656ba210a67849ad3f42a9408d"
       },
       "candidate": {
@@ -9575,8 +9573,8 @@
         "turn": 5,
         "life": 25,
         "remaining": "",
-        "ms": 80,
-        "cpuMs": 78,
+        "ms": 88,
+        "cpuMs": 125,
         "startHash": "ec95fa055be40431b2fb3fab2276ca0d87b7a2656ba210a67849ad3f42a9408d"
       }
     },
@@ -9598,8 +9596,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 80,
-        "cpuMs": 172,
+        "ms": 76,
+        "cpuMs": 125,
         "startHash": "1a6342245e7ae5a0777fbdeb9c27d15d402664dfded95361e975439447185b51"
       },
       "candidate": {
@@ -9610,8 +9608,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 124,
-        "cpuMs": 187,
+        "ms": 207,
+        "cpuMs": 250,
         "startHash": "1a6342245e7ae5a0777fbdeb9c27d15d402664dfded95361e975439447185b51"
       }
     },
@@ -9633,8 +9631,8 @@
         "turn": 7,
         "life": 46,
         "remaining": "",
-        "ms": 139,
-        "cpuMs": 171,
+        "ms": 162,
+        "cpuMs": 249,
         "startHash": "f5465b7417eea1c7b2abf935a33ef26066e8c6b43f31107dd6ff6c1254460814"
       },
       "candidate": {
@@ -9645,8 +9643,8 @@
         "turn": 7,
         "life": 46,
         "remaining": "",
-        "ms": 130,
-        "cpuMs": 172,
+        "ms": 156,
+        "cpuMs": 156,
         "startHash": "f5465b7417eea1c7b2abf935a33ef26066e8c6b43f31107dd6ff6c1254460814"
       }
     },
@@ -9668,8 +9666,8 @@
         "turn": 4,
         "life": 24,
         "remaining": "",
-        "ms": 54,
-        "cpuMs": 47,
+        "ms": 68,
+        "cpuMs": 94,
         "startHash": "8f0ac31a84afcb4fff5f2ea1ea325713584d52d423f57a12fc927f61cce595c8"
       },
       "candidate": {
@@ -9680,8 +9678,8 @@
         "turn": 9,
         "life": 42,
         "remaining": "",
-        "ms": 165,
-        "cpuMs": 187,
+        "ms": 280,
+        "cpuMs": 374,
         "startHash": "8f0ac31a84afcb4fff5f2ea1ea325713584d52d423f57a12fc927f61cce595c8"
       }
     },
@@ -9703,8 +9701,8 @@
         "turn": 18,
         "life": 50,
         "remaining": "",
-        "ms": 362,
-        "cpuMs": 391,
+        "ms": 567,
+        "cpuMs": 609,
         "startHash": "d3625cf00dc446417c9e7f7160b8167930e68073487d150458454714ec74e633"
       },
       "candidate": {
@@ -9715,8 +9713,8 @@
         "turn": 16,
         "life": 50,
         "remaining": "",
-        "ms": 459,
-        "cpuMs": 813,
+        "ms": 422,
+        "cpuMs": 500,
         "startHash": "d3625cf00dc446417c9e7f7160b8167930e68073487d150458454714ec74e633"
       }
     },
@@ -9738,8 +9736,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 175,
-        "cpuMs": 265,
+        "ms": 260,
+        "cpuMs": 344,
         "startHash": "a3393f3fb70f861d7a2f585f940300b5642e74c394ffb1b05882b10396b39ef6"
       },
       "candidate": {
@@ -9750,8 +9748,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 193,
-        "cpuMs": 187,
+        "ms": 270,
+        "cpuMs": 329,
         "startHash": "a3393f3fb70f861d7a2f585f940300b5642e74c394ffb1b05882b10396b39ef6"
       }
     },
@@ -9773,8 +9771,8 @@
         "turn": 14,
         "life": 50,
         "remaining": "",
-        "ms": 256,
-        "cpuMs": 281,
+        "ms": 374,
+        "cpuMs": 390,
         "startHash": "a1bdbe12c2c34490426380af551221bd37f952333ecd507376b49cdb5d95984d"
       },
       "candidate": {
@@ -9785,8 +9783,8 @@
         "turn": 16,
         "life": 50,
         "remaining": "",
-        "ms": 359,
-        "cpuMs": 375,
+        "ms": 478,
+        "cpuMs": 484,
         "startHash": "a1bdbe12c2c34490426380af551221bd37f952333ecd507376b49cdb5d95984d"
       }
     },
@@ -9808,8 +9806,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 167,
-        "cpuMs": 173,
+        "ms": 248,
+        "cpuMs": 266,
         "startHash": "9b9fc221325a7880dbdae5c488179d13ea794f3ec2fdfb9e12c122e700d0e117"
       },
       "candidate": {
@@ -9820,8 +9818,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 211,
-        "cpuMs": 250,
+        "ms": 322,
+        "cpuMs": 359,
         "startHash": "9b9fc221325a7880dbdae5c488179d13ea794f3ec2fdfb9e12c122e700d0e117"
       }
     },
@@ -9843,8 +9841,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 168,
-        "cpuMs": 171,
+        "ms": 293,
+        "cpuMs": 406,
         "startHash": "a11f68d8292864a386bd7408804314e2391d7010ed550c8a8e6205edfb149537"
       },
       "candidate": {
@@ -9855,8 +9853,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 170,
-        "cpuMs": 171,
+        "ms": 221,
+        "cpuMs": 266,
         "startHash": "a11f68d8292864a386bd7408804314e2391d7010ed550c8a8e6205edfb149537"
       }
     },
@@ -9878,8 +9876,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 156,
-        "cpuMs": 156,
+        "ms": 278,
+        "cpuMs": 312,
         "startHash": "456152d72523f7cb50085675908d56f41e0d05eecd07bd64822baba273f24021"
       },
       "candidate": {
@@ -9890,8 +9888,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 157,
-        "cpuMs": 219,
+        "ms": 634,
+        "cpuMs": 563,
         "startHash": "456152d72523f7cb50085675908d56f41e0d05eecd07bd64822baba273f24021"
       }
     },
@@ -9913,8 +9911,8 @@
         "turn": 9,
         "life": 47,
         "remaining": "",
-        "ms": 215,
-        "cpuMs": 235,
+        "ms": 460,
+        "cpuMs": 484,
         "startHash": "e7f3a56fe098a856965dbc35f574553b2c0849cbf49ad51a97a8a392e8e9c37c"
       },
       "candidate": {
@@ -9925,8 +9923,8 @@
         "turn": 7,
         "life": 37,
         "remaining": "",
-        "ms": 178,
-        "cpuMs": 203,
+        "ms": 376,
+        "cpuMs": 421,
         "startHash": "e7f3a56fe098a856965dbc35f574553b2c0849cbf49ad51a97a8a392e8e9c37c"
       }
     },
@@ -9948,8 +9946,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 125,
-        "cpuMs": 141,
+        "ms": 441,
+        "cpuMs": 391,
         "startHash": "624fa81f2e57f5cfcb110c3ba6b9a83eaafd54fdc97becad630f54ce4c0554de"
       },
       "candidate": {
@@ -9960,8 +9958,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 93,
-        "cpuMs": 140,
+        "ms": 147,
+        "cpuMs": 187,
         "startHash": "624fa81f2e57f5cfcb110c3ba6b9a83eaafd54fdc97becad630f54ce4c0554de"
       }
     },
@@ -9983,8 +9981,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 164,
-        "cpuMs": 234,
+        "ms": 223,
+        "cpuMs": 219,
         "startHash": "92dcc1f85886e6a98c7c2ecf0da781030e0bb6cf6a1af58547b357c740709002"
       },
       "candidate": {
@@ -9995,8 +9993,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 184,
-        "cpuMs": 235,
+        "ms": 241,
+        "cpuMs": 265,
         "startHash": "92dcc1f85886e6a98c7c2ecf0da781030e0bb6cf6a1af58547b357c740709002"
       }
     },
@@ -10018,8 +10016,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 76,
-        "cpuMs": 125,
+        "ms": 88,
+        "cpuMs": 78,
         "startHash": "d1fc049c7ef1f54708d329d08c5634426838af4787e1bbe5ec3e6a41a3a70949"
       },
       "candidate": {
@@ -10030,8 +10028,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 132,
-        "cpuMs": 202,
+        "ms": 108,
+        "cpuMs": 140,
         "startHash": "d1fc049c7ef1f54708d329d08c5634426838af4787e1bbe5ec3e6a41a3a70949"
       }
     },
@@ -10053,8 +10051,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 88,
-        "cpuMs": 125,
+        "ms": 86,
+        "cpuMs": 94,
         "startHash": "34b3a3f9c72eec3e2a43ad2772d2926a87fece6d1c47f93541ea44998e428877"
       },
       "candidate": {
@@ -10065,8 +10063,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 71,
-        "cpuMs": 94,
+        "ms": 95,
+        "cpuMs": 109,
         "startHash": "34b3a3f9c72eec3e2a43ad2772d2926a87fece6d1c47f93541ea44998e428877"
       }
     },
@@ -10088,8 +10086,8 @@
         "turn": 6,
         "life": 19,
         "remaining": "",
-        "ms": 117,
-        "cpuMs": 141,
+        "ms": 150,
+        "cpuMs": 234,
         "startHash": "57eb4d36e95c8c3c9e44090459b58a0cd92c97350b727cf2cecfce62b23e1740"
       },
       "candidate": {
@@ -10100,8 +10098,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 152,
-        "cpuMs": 188,
+        "ms": 208,
+        "cpuMs": 203,
         "startHash": "57eb4d36e95c8c3c9e44090459b58a0cd92c97350b727cf2cecfce62b23e1740"
       }
     },
@@ -10123,8 +10121,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 87,
-        "cpuMs": 78,
+        "ms": 120,
+        "cpuMs": 124,
         "startHash": "09e1cc9ec0e11446e50153d8cadd9f6f7f6287953b6ba4e099aec58976e0e73f"
       },
       "candidate": {
@@ -10135,8 +10133,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 81,
-        "cpuMs": 78,
+        "ms": 107,
+        "cpuMs": 110,
         "startHash": "09e1cc9ec0e11446e50153d8cadd9f6f7f6287953b6ba4e099aec58976e0e73f"
       }
     },
@@ -10158,8 +10156,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 219,
-        "cpuMs": 296,
+        "ms": 297,
+        "cpuMs": 358,
         "startHash": "876feb064ae7a34afa2f6e7f8abcfe5b581950037b7aa07dc9186533020b0eb7"
       },
       "candidate": {
@@ -10170,8 +10168,8 @@
         "turn": 14,
         "life": 50,
         "remaining": "",
-        "ms": 470,
-        "cpuMs": 547,
+        "ms": 395,
+        "cpuMs": 438,
         "startHash": "876feb064ae7a34afa2f6e7f8abcfe5b581950037b7aa07dc9186533020b0eb7"
       }
     },
@@ -10193,8 +10191,8 @@
         "turn": 9,
         "life": 46,
         "remaining": "",
-        "ms": 271,
-        "cpuMs": 297,
+        "ms": 238,
+        "cpuMs": 250,
         "startHash": "4f0b9f1bceca2378892f7862312132aadceb288fe596e0573c7ae4ccd6406e78"
       },
       "candidate": {
@@ -10205,8 +10203,8 @@
         "turn": 7,
         "life": 36,
         "remaining": "",
-        "ms": 231,
-        "cpuMs": 235,
+        "ms": 236,
+        "cpuMs": 266,
         "startHash": "4f0b9f1bceca2378892f7862312132aadceb288fe596e0573c7ae4ccd6406e78"
       }
     },
@@ -10228,8 +10226,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 514,
-        "cpuMs": 422,
+        "ms": 200,
+        "cpuMs": 219,
         "startHash": "c64f5b7b903064a9d63ced9d23f4dfe30fd015e0e96ba91f8649c026a5fd7be0"
       },
       "candidate": {
@@ -10240,8 +10238,8 @@
         "turn": 8,
         "life": 50,
         "remaining": "",
-        "ms": 198,
-        "cpuMs": 250,
+        "ms": 185,
+        "cpuMs": 219,
         "startHash": "c64f5b7b903064a9d63ced9d23f4dfe30fd015e0e96ba91f8649c026a5fd7be0"
       }
     },
@@ -10263,8 +10261,8 @@
         "turn": 17,
         "life": 50,
         "remaining": "",
-        "ms": 764,
-        "cpuMs": 812,
+        "ms": 545,
+        "cpuMs": 547,
         "startHash": "6f212c04bf31aa088f18df56879d4ec0200083139ebfbd5305e427129375db3c"
       },
       "candidate": {
@@ -10275,8 +10273,8 @@
         "turn": 15,
         "life": 50,
         "remaining": "",
-        "ms": 653,
-        "cpuMs": 687,
+        "ms": 437,
+        "cpuMs": 563,
         "startHash": "6f212c04bf31aa088f18df56879d4ec0200083139ebfbd5305e427129375db3c"
       }
     },
@@ -10298,8 +10296,8 @@
         "turn": 5,
         "life": 49,
         "remaining": "",
-        "ms": 325,
-        "cpuMs": 281,
+        "ms": 116,
+        "cpuMs": 94,
         "startHash": "4be1c0055edeeab91b36df47345324f78ce9919be84d1f74555a6ba7cc6bcbcc"
       },
       "candidate": {
@@ -10310,8 +10308,8 @@
         "turn": 4,
         "life": 49,
         "remaining": "",
-        "ms": 69,
-        "cpuMs": 78,
+        "ms": 108,
+        "cpuMs": 110,
         "startHash": "4be1c0055edeeab91b36df47345324f78ce9919be84d1f74555a6ba7cc6bcbcc"
       }
     },
@@ -10333,8 +10331,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 137,
-        "cpuMs": 172,
+        "ms": 103,
+        "cpuMs": 125,
         "startHash": "20f66126c4ccd2329d580c290358ca266d7bfc5cc91e79d522088789956641b0"
       },
       "candidate": {
@@ -10345,8 +10343,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 77,
-        "cpuMs": 78,
+        "ms": 106,
+        "cpuMs": 141,
         "startHash": "20f66126c4ccd2329d580c290358ca266d7bfc5cc91e79d522088789956641b0"
       }
     },
@@ -10368,8 +10366,8 @@
         "turn": 10,
         "life": 39,
         "remaining": "",
-        "ms": 229,
-        "cpuMs": 297,
+        "ms": 233,
+        "cpuMs": 250,
         "startHash": "b0ede604676e0213049603a8dd63ca580554ba16b4b89d4f3a0e93ee22e95c8a"
       },
       "candidate": {
@@ -10380,8 +10378,8 @@
         "turn": 10,
         "life": 39,
         "remaining": "",
-        "ms": 200,
-        "cpuMs": 218,
+        "ms": 248,
+        "cpuMs": 250,
         "startHash": "b0ede604676e0213049603a8dd63ca580554ba16b4b89d4f3a0e93ee22e95c8a"
       }
     },
@@ -10403,8 +10401,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 141,
-        "cpuMs": 172,
+        "ms": 171,
+        "cpuMs": 188,
         "startHash": "0cd1c6c9882abf2772ab89c9dd90ef0baaefeb41964747ebf2bf7fe51891ba0d"
       },
       "candidate": {
@@ -10415,8 +10413,8 @@
         "turn": 7,
         "life": 29,
         "remaining": "",
-        "ms": 130,
-        "cpuMs": 188,
+        "ms": 167,
+        "cpuMs": 234,
         "startHash": "0cd1c6c9882abf2772ab89c9dd90ef0baaefeb41964747ebf2bf7fe51891ba0d"
       }
     },
@@ -10438,8 +10436,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 243,
-        "cpuMs": 281,
+        "ms": 348,
+        "cpuMs": 343,
         "startHash": "9b467dcd30fd08ba45022c02016dbe2cd765a253d32d8aa693c06153db4003e7"
       },
       "candidate": {
@@ -10450,8 +10448,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 212,
-        "cpuMs": 234,
+        "ms": 332,
+        "cpuMs": 406,
         "startHash": "9b467dcd30fd08ba45022c02016dbe2cd765a253d32d8aa693c06153db4003e7"
       }
     },
@@ -10473,8 +10471,8 @@
         "turn": 8,
         "life": 38,
         "remaining": "",
-        "ms": 252,
-        "cpuMs": 328,
+        "ms": 224,
+        "cpuMs": 219,
         "startHash": "055fdfb97d1d7d323d786e8828a4f968281eb494eca9442dddfd6a1ffab61b28"
       },
       "candidate": {
@@ -10485,8 +10483,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 234,
-        "cpuMs": 250,
+        "ms": 279,
+        "cpuMs": 328,
         "startHash": "055fdfb97d1d7d323d786e8828a4f968281eb494eca9442dddfd6a1ffab61b28"
       }
     },
@@ -10508,8 +10506,8 @@
         "turn": 4,
         "life": 19,
         "remaining": "",
-        "ms": 178,
-        "cpuMs": 203,
+        "ms": 106,
+        "cpuMs": 125,
         "startHash": "012b967bcd5ca398d3a82a7be189ce15d1f8ebf3a8fc811c7f03e7039e899fec"
       },
       "candidate": {
@@ -10520,8 +10518,8 @@
         "turn": 4,
         "life": 19,
         "remaining": "",
-        "ms": 162,
-        "cpuMs": 188,
+        "ms": 113,
+        "cpuMs": 125,
         "startHash": "012b967bcd5ca398d3a82a7be189ce15d1f8ebf3a8fc811c7f03e7039e899fec"
       }
     },
@@ -10543,8 +10541,8 @@
         "turn": 7,
         "life": 48,
         "remaining": "",
-        "ms": 138,
-        "cpuMs": 141,
+        "ms": 192,
+        "cpuMs": 218,
         "startHash": "d21e55a1d2d0929afbb153d981a8ef7952f5316035752bac126c483bc2f7f78e"
       },
       "candidate": {
@@ -10555,8 +10553,8 @@
         "turn": 5,
         "life": 40,
         "remaining": "",
-        "ms": 173,
-        "cpuMs": 265,
+        "ms": 110,
+        "cpuMs": 125,
         "startHash": "d21e55a1d2d0929afbb153d981a8ef7952f5316035752bac126c483bc2f7f78e"
       }
     },
@@ -10578,8 +10576,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 122,
-        "cpuMs": 156,
+        "ms": 148,
+        "cpuMs": 187,
         "startHash": "46571ca6a501c9792681b18d3d9beb23140e0c095e58f827d149010a5c479fcf"
       },
       "candidate": {
@@ -10590,8 +10588,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 100,
-        "cpuMs": 109,
+        "ms": 145,
+        "cpuMs": 188,
         "startHash": "46571ca6a501c9792681b18d3d9beb23140e0c095e58f827d149010a5c479fcf"
       }
     },
@@ -10613,8 +10611,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 234,
-        "cpuMs": 235,
+        "ms": 417,
+        "cpuMs": 422,
         "startHash": "f8254b5f087e98e94ec6ccde90ec2170e111db7a9c35d26a100e83595f76fdc3"
       },
       "candidate": {
@@ -10625,8 +10623,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 104,
-        "cpuMs": 109,
+        "ms": 181,
+        "cpuMs": 203,
         "startHash": "f8254b5f087e98e94ec6ccde90ec2170e111db7a9c35d26a100e83595f76fdc3"
       }
     },
@@ -10648,8 +10646,8 @@
         "turn": 6,
         "life": 31,
         "remaining": "",
-        "ms": 124,
-        "cpuMs": 141,
+        "ms": 210,
+        "cpuMs": 266,
         "startHash": "d22e146149bbacd9549086d81f6a6931894cafde767a1de1472f200ca94dd021"
       },
       "candidate": {
@@ -10660,8 +10658,8 @@
         "turn": 8,
         "life": 36,
         "remaining": "",
-        "ms": 134,
-        "cpuMs": 156,
+        "ms": 250,
+        "cpuMs": 281,
         "startHash": "d22e146149bbacd9549086d81f6a6931894cafde767a1de1472f200ca94dd021"
       }
     },
@@ -10683,8 +10681,8 @@
         "turn": 13,
         "life": 50,
         "remaining": "",
-        "ms": 345,
-        "cpuMs": 360,
+        "ms": 484,
+        "cpuMs": 515,
         "startHash": "6501abb3f16a14f7a3136865a157e0a3a42b78fd01f1b57848f8be7bf5e3700b"
       },
       "candidate": {
@@ -10695,8 +10693,8 @@
         "turn": 9,
         "life": 26,
         "remaining": "",
-        "ms": 178,
-        "cpuMs": 234,
+        "ms": 285,
+        "cpuMs": 328,
         "startHash": "6501abb3f16a14f7a3136865a157e0a3a42b78fd01f1b57848f8be7bf5e3700b"
       }
     },
@@ -10719,7 +10717,7 @@
         "life": -5,
         "remaining": "1/1/1",
         "ms": 21,
-        "cpuMs": 47,
+        "cpuMs": 16,
         "startHash": "81af150fff7242737a997338423c5b8ec8b33dbacf0257c52fdfe5aebeaa2563"
       },
       "candidate": {
@@ -10730,8 +10728,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 131,
-        "cpuMs": 204,
+        "ms": 156,
+        "cpuMs": 188,
         "startHash": "81af150fff7242737a997338423c5b8ec8b33dbacf0257c52fdfe5aebeaa2563"
       }
     },
@@ -10753,8 +10751,8 @@
         "turn": 6,
         "life": 29,
         "remaining": "",
-        "ms": 97,
-        "cpuMs": 109,
+        "ms": 165,
+        "cpuMs": 172,
         "startHash": "e121a331de1dcc0efb3c24bd8c752705729985ab4adbd5a4394f293ac372544f"
       },
       "candidate": {
@@ -10765,8 +10763,8 @@
         "turn": 4,
         "life": 24,
         "remaining": "",
-        "ms": 71,
-        "cpuMs": 110,
+        "ms": 102,
+        "cpuMs": 140,
         "startHash": "e121a331de1dcc0efb3c24bd8c752705729985ab4adbd5a4394f293ac372544f"
       }
     },
@@ -10788,8 +10786,8 @@
         "turn": 8,
         "life": 44,
         "remaining": "",
-        "ms": 137,
-        "cpuMs": 173,
+        "ms": 256,
+        "cpuMs": 266,
         "startHash": "557191d5618c25333f3867a6bc3cb0371b68a3b74aba02b013092ff8b5469dfc"
       },
       "candidate": {
@@ -10800,8 +10798,8 @@
         "turn": 8,
         "life": 44,
         "remaining": "",
-        "ms": 139,
-        "cpuMs": 141,
+        "ms": 244,
+        "cpuMs": 297,
         "startHash": "557191d5618c25333f3867a6bc3cb0371b68a3b74aba02b013092ff8b5469dfc"
       }
     },
@@ -10823,8 +10821,8 @@
         "turn": 14,
         "life": 49,
         "remaining": "",
-        "ms": 338,
-        "cpuMs": 359,
+        "ms": 517,
+        "cpuMs": 515,
         "startHash": "dd104ec0ccf9bce74f37cca1792fdcdc98420074440e1651197f6432840c48c2"
       },
       "candidate": {
@@ -10835,8 +10833,8 @@
         "turn": 13,
         "life": 44,
         "remaining": "",
-        "ms": 320,
-        "cpuMs": 343,
+        "ms": 438,
+        "cpuMs": 438,
         "startHash": "dd104ec0ccf9bce74f37cca1792fdcdc98420074440e1651197f6432840c48c2"
       }
     },
@@ -10858,8 +10856,8 @@
         "turn": 5,
         "life": 32,
         "remaining": "",
-        "ms": 89,
-        "cpuMs": 109,
+        "ms": 126,
+        "cpuMs": 156,
         "startHash": "d183e1f77504e010b2985578984b0fbbda216f26fa10bcef22105c42d5841030"
       },
       "candidate": {
@@ -10870,8 +10868,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 119,
-        "cpuMs": 157,
+        "ms": 167,
+        "cpuMs": 187,
         "startHash": "d183e1f77504e010b2985578984b0fbbda216f26fa10bcef22105c42d5841030"
       }
     },
@@ -10893,8 +10891,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 190,
-        "cpuMs": 234,
+        "ms": 321,
+        "cpuMs": 312,
         "startHash": "6aeb5de1b7209ddf8d79ff48d3b0ab561b4d29ae69de2a9e2f5e00b6715d74e8"
       },
       "candidate": {
@@ -10905,8 +10903,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 260,
-        "cpuMs": 297,
+        "ms": 453,
+        "cpuMs": 469,
         "startHash": "6aeb5de1b7209ddf8d79ff48d3b0ab561b4d29ae69de2a9e2f5e00b6715d74e8"
       }
     },
@@ -10928,8 +10926,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 127,
-        "cpuMs": 125,
+        "ms": 183,
+        "cpuMs": 265,
         "startHash": "5743d8aaa468b74e16467e396c9b68b88d72ee8ded1bc6a36701320fdc8ec9c7"
       },
       "candidate": {
@@ -10940,8 +10938,8 @@
         "turn": 12,
         "life": 50,
         "remaining": "",
-        "ms": 262,
-        "cpuMs": 281,
+        "ms": 825,
+        "cpuMs": 1843,
         "startHash": "5743d8aaa468b74e16467e396c9b68b88d72ee8ded1bc6a36701320fdc8ec9c7"
       }
     },
@@ -10963,8 +10961,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 213,
-        "cpuMs": 234,
+        "ms": 296,
+        "cpuMs": 359,
         "startHash": "652d7719a608039a085ee0b517ef8ba36b634c2174c463e46209e0a625f78eb2"
       },
       "candidate": {
@@ -10975,8 +10973,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 218,
-        "cpuMs": 265,
+        "ms": 356,
+        "cpuMs": 422,
         "startHash": "652d7719a608039a085ee0b517ef8ba36b634c2174c463e46209e0a625f78eb2"
       }
     },
@@ -10998,7 +10996,7 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 166,
+        "ms": 172,
         "cpuMs": 188,
         "startHash": "18c8541bacbfcd8f09738754dad2a8e464d097d6007ccf4c4f7c3923223f14a3"
       },
@@ -11010,8 +11008,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 152,
-        "cpuMs": 157,
+        "ms": 170,
+        "cpuMs": 203,
         "startHash": "18c8541bacbfcd8f09738754dad2a8e464d097d6007ccf4c4f7c3923223f14a3"
       }
     },
@@ -11033,8 +11031,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 214,
-        "cpuMs": 203,
+        "ms": 296,
+        "cpuMs": 360,
         "startHash": "49c97db2114a4d46ebbf112d13522d66920ec7a836fe1079740efeb5a151d9aa"
       },
       "candidate": {
@@ -11045,8 +11043,8 @@
         "turn": 11,
         "life": 47,
         "remaining": "",
-        "ms": 233,
-        "cpuMs": 312,
+        "ms": 306,
+        "cpuMs": 311,
         "startHash": "49c97db2114a4d46ebbf112d13522d66920ec7a836fe1079740efeb5a151d9aa"
       }
     },
@@ -11068,8 +11066,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 153,
-        "cpuMs": 172,
+        "ms": 183,
+        "cpuMs": 188,
         "startHash": "db4084c03542d9581f975ca142d42af5101be71ee63d58e2ecd1f961593edf60"
       },
       "candidate": {
@@ -11080,8 +11078,8 @@
         "turn": 6,
         "life": 50,
         "remaining": "",
-        "ms": 171,
-        "cpuMs": 203,
+        "ms": 201,
+        "cpuMs": 235,
         "startHash": "db4084c03542d9581f975ca142d42af5101be71ee63d58e2ecd1f961593edf60"
       }
     },
@@ -11103,8 +11101,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 320,
-        "cpuMs": 360,
+        "ms": 316,
+        "cpuMs": 359,
         "startHash": "3fb87e8ba0c088815e50a95192e9bb88ba36c7aadd6dc732b19459b56116dfeb"
       },
       "candidate": {
@@ -11115,8 +11113,8 @@
         "turn": 9,
         "life": 50,
         "remaining": "",
-        "ms": 312,
-        "cpuMs": 328,
+        "ms": 306,
+        "cpuMs": 344,
         "startHash": "3fb87e8ba0c088815e50a95192e9bb88ba36c7aadd6dc732b19459b56116dfeb"
       }
     },
@@ -11138,8 +11136,8 @@
         "turn": 7,
         "life": 36,
         "remaining": "",
-        "ms": 151,
-        "cpuMs": 172,
+        "ms": 174,
+        "cpuMs": 203,
         "startHash": "97591ebc0c92f73a5318f46902f9d3f54715defe90553a8ebc8fdc5a845d0ac5"
       },
       "candidate": {
@@ -11150,8 +11148,8 @@
         "turn": 7,
         "life": 36,
         "remaining": "",
-        "ms": 130,
-        "cpuMs": 125,
+        "ms": 177,
+        "cpuMs": 219,
         "startHash": "97591ebc0c92f73a5318f46902f9d3f54715defe90553a8ebc8fdc5a845d0ac5"
       }
     },
@@ -11173,8 +11171,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 177,
-        "cpuMs": 219,
+        "ms": 139,
+        "cpuMs": 172,
         "startHash": "32654ae1280f0fe0906ef456f8db5240501f975286dcdf912a94d195f70224c7"
       },
       "candidate": {
@@ -11185,8 +11183,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 116,
-        "cpuMs": 187,
+        "ms": 97,
+        "cpuMs": 141,
         "startHash": "32654ae1280f0fe0906ef456f8db5240501f975286dcdf912a94d195f70224c7"
       }
     },
@@ -11208,8 +11206,8 @@
         "turn": 5,
         "life": 50,
         "remaining": "",
-        "ms": 227,
-        "cpuMs": 235,
+        "ms": 137,
+        "cpuMs": 172,
         "startHash": "4d9a3f2c1c426723e795a04f75cc3b5cc9858c25fd67be91662126b896764691"
       },
       "candidate": {
@@ -11220,8 +11218,8 @@
         "turn": 4,
         "life": 50,
         "remaining": "",
-        "ms": 140,
-        "cpuMs": 203,
+        "ms": 118,
+        "cpuMs": 188,
         "startHash": "4d9a3f2c1c426723e795a04f75cc3b5cc9858c25fd67be91662126b896764691"
       }
     },
@@ -11244,7 +11242,7 @@
         "life": 50,
         "remaining": "",
         "ms": 125,
-        "cpuMs": 141,
+        "cpuMs": 156,
         "startHash": "f6b977582a2691f023e46fda7e2c61790a6d03de83871f386c78c862056f2ff1"
       },
       "candidate": {
@@ -11255,8 +11253,8 @@
         "turn": 3,
         "life": 50,
         "remaining": "",
-        "ms": 148,
-        "cpuMs": 172,
+        "ms": 144,
+        "cpuMs": 156,
         "startHash": "f6b977582a2691f023e46fda7e2c61790a6d03de83871f386c78c862056f2ff1"
       }
     },
@@ -11278,8 +11276,8 @@
         "turn": 10,
         "life": 50,
         "remaining": "",
-        "ms": 284,
-        "cpuMs": 390,
+        "ms": 363,
+        "cpuMs": 375,
         "startHash": "480adbaa83df49442c140d90169eb09269aacda07f9e9162c1198ef1d2aa709a"
       },
       "candidate": {
@@ -11290,8 +11288,8 @@
         "turn": 11,
         "life": 50,
         "remaining": "",
-        "ms": 320,
-        "cpuMs": 359,
+        "ms": 375,
+        "cpuMs": 453,
         "startHash": "480adbaa83df49442c140d90169eb09269aacda07f9e9162c1198ef1d2aa709a"
       }
     },
@@ -11313,8 +11311,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 255,
-        "cpuMs": 297,
+        "ms": 203,
+        "cpuMs": 203,
         "startHash": "e5947b918d1a8fce1abdcffcddfa51956de0f67395f4f47bf6370a084ea97419"
       },
       "candidate": {
@@ -11325,8 +11323,8 @@
         "turn": 7,
         "life": 50,
         "remaining": "",
-        "ms": 194,
-        "cpuMs": 234,
+        "ms": 196,
+        "cpuMs": 250,
         "startHash": "e5947b918d1a8fce1abdcffcddfa51956de0f67395f4f47bf6370a084ea97419"
       }
     }
