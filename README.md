@@ -23,6 +23,8 @@ node results/verify.js
 
 困难 Ex4-6「北极光」的离线默认策略已加入可见断链救援规则。216 局配对测试中候选赢 200 局，缓存基线赢 190 局，没有基线胜局回退。样本仅覆盖这一关。完整规则和逐局记录见[北极光实验报告](docs/SYNCHRO-MEMO.md#北极光可见断链救援)与[配对数据](results/aurora-visible-guard-pairs.json)。传入 `--synchro-memo` 可运行缓存基线。
 
+后续 320 局交叉种子复测中，候选赢 304 局，基线赢 300 局，含 3 次基线胜局回退。新的一批 64 个种子上候选 64/64 胜，基线 63/64 胜。详见[后续复测记录](docs/SYNCHRO-MEMO.md#后续种子与装备复测)和[逐局数据](results/aurora-cross-seed-followup.json)。
+
 维护战绩页时，运行 `node results/report.js` 从已发布的 JSON 更新 HTML 内的逐局记录，再用 `node results/verify.js` 核对两处数据是否一致。
 
 ## 先看一局
