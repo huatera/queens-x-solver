@@ -9,7 +9,7 @@
   },
   "scripts": {
     "extract": "node extract.js",
-    "test": "node test-core.js && node test-adapter.js && node test-clone-paths.js && node test-live-safety.js && node test-belief-adviser.js && node test-fair-run-manifest.js && node test-glasses-audit.js && node test-objectives.js && node test-rule6-scope.js && node test-search-budget.js && node test-shop-loadout.js && node test-freeze-guard.js && node test-certify.js && node test-backtrack.js && node test-per-chapter.js && node test-achievement.js && node test-inventory.js && node test-tutorial.js && node test-web.js && node test-realtime.js && node test-suffix-cache.js && node test-cross-seed.js && node test-write-set.js && node test-optimization.js",
+    "test": "node test-core.js && node test-adapter.js && node test-clone-paths.js && node test-live-safety.js && node test-aurora-deck-belief.js && node test-belief-adviser.js && node test-fair-run-manifest.js && node test-glasses-audit.js && node test-objectives.js && node test-rule6-scope.js && node test-search-budget.js && node test-shop-loadout.js && node test-freeze-guard.js && node test-certify.js && node test-backtrack.js && node test-per-chapter.js && node test-achievement.js && node test-inventory.js && node test-tutorial.js && node test-web.js && node test-realtime.js && node test-suffix-cache.js && node test-cross-seed.js && node test-write-set.js && node test-optimization.js",
     "web": "node web/server.js",
     "inventory": "node inventory.js",
     "probe-space": "node probe-loadout-space.js",

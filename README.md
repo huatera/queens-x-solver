@@ -25,6 +25,8 @@ node results/verify.js
 
 后续 320 局交叉种子复测中，候选赢 304 局，基线赢 300 局，含 3 次基线胜局回退。新的一批 64 个种子上候选 64/64 胜，基线 63/64 胜。详见[后续复测记录](docs/SYNCHRO-MEMO.md#后续种子与装备复测)和[逐局数据](results/aurora-cross-seed-followup.json)。
 
+按公开牌型估算抽牌概率的实验，在 280 局中比已发布候选多赢 1 局，但新种子集胜局数持平，且增加扩展和 CPU 用时，因此仍留在实验目录。[报告与逐局数据](docs/SYNCHRO-MEMO.md#按公开牌型估算抽牌概率)。
+
 维护战绩页时，运行 `node results/report.js` 从已发布的 JSON 更新 HTML 内的逐局记录，再用 `node results/verify.js` 核对两处数据是否一致。
 
 ## 先看一局

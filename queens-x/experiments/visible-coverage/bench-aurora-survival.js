@@ -7,6 +7,8 @@ const { test } = require('./check');
 const frozen = require('./visible-policy');
 const memo = require('./synchro-memo');
 const { makePolicy } = require('./aurora-survival');
+const prior = require('./aurora-candidate');
+const { makeBeliefPolicy } = require('./aurora-belief-policy');
 
 const mode = process.argv[2];
 const range = (first, size) => Array.from({ length: size }, (_, i) => first + i);
@@ -24,6 +26,12 @@ const samples = {
   'late4-heldout': range(780001, 64),
   'final-screen': [...screen, ...range(720001, 64), ...range(730001, 64)],
   'final-heldout': range(800001, 64),
+  'belief-screen': [...screen, ...range(720001, 64), ...range(730001, 64), ...range(810001, 64)],
+  'belief-heldout': range(880001, 64),
+  'belief-screen25': [...screen, ...range(720001, 64), ...range(730001, 64), ...range(810001, 64)],
+  'belief-heldout25': range(890001, 64),
+  'belief-screen75': [...screen, ...range(720001, 64), ...range(730001, 64), ...range(810001, 64)],
+  'belief-heldout75': range(900001, 64),
   'wide-screen': [...screen, ...range(720001, 64), ...range(730001, 64)],
   'wide-heldout': range(790001, 64)
 };
@@ -36,6 +44,14 @@ if (mode === 'final-screen' || mode === 'final-heldout') {
     reserve: 12, guardPlays: true, objectiveGuard: true, guardAfterCombo: 2,
     guardThroughTurn: 2, objectiveGuardStartTurn: 3,
     rescueNoDrawStart: true, rescueSameSuitStart: true, rescueNoDrawMinCard: 7
+  });
+} else if (mode === 'belief-screen' || mode === 'belief-heldout' ||
+    mode === 'belief-screen25' || mode === 'belief-heldout25' ||
+    mode === 'belief-screen75' || mode === 'belief-heldout75') {
+  variants.prior = prior;
+  variants.deckBelief = makeBeliefPolicy({
+    reserve: 12,
+    minimumProbabilityGain: mode.endsWith('75') ? 0.75 : mode.endsWith('25') ? 0.25 : 0
   });
 } else if (mode === 'wide-screen' || mode === 'wide-heldout') {
   variants.frozen = frozen;
